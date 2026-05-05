@@ -22,7 +22,7 @@ export function buildIndex(termos: Termo[]) {
 export function search(
   fuse: Fuse<Termo>,
   query: string,
-  filtros?: { categoria?: string; nivel?: 'TEPH' }
+  filtros?: { categoria?: string; nivel?: 'Bombeiro' }
 ): Termo[] {
   const q = query.trim()
   if (!q) return []

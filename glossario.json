@@ -4,7 +4,7 @@
     "data": "2026-05-04",
     "lingua": "pt-PT",
     "publico": [
-      "TEPH"
+      "Bombeiro"
     ],
     "categorias": [
       "SBV",
@@ -32,7 +32,7 @@
       "abreviatura": "RCP",
       "categoria": "SBV",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Conjunto de manobras que visam manter a perfusão cerebral e cardíaca em situação de paragem cardiorrespiratória. Inclui compressões torácicas e ventilações artificiais.",
       "detalhes": "Adulto: 30 compressões : 2 ventilações, frequência 100-120/min, profundidade 5-6 cm. Com via aérea avançada: compressões contínuas + 1 ventilação a cada 6 seg.",
@@ -49,7 +49,7 @@
       "abreviatura": "PCR",
       "categoria": "SBV",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Cessação súbita da função cardíaca e respiratória eficazes, resultando em ausência de pulso central e apneia ou respiração agónica.",
       "detalhes": "Ritmos chocáveis: FV, TVSP. Ritmos não chocáveis: Assistolia, AESP.",
@@ -68,7 +68,7 @@
       "abreviatura": "DAE",
       "categoria": "SBV",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Dispositivo capaz de analisar automaticamente o ritmo cardíaco e administrar um choque eléctrico quando detecta ritmo chocável (FV ou TVSP).",
       "detalhes": "Ligar imediatamente após identificar PCR. Minimizar interrupções nas compressões. DAE com modo pediátrico (atenuador): usar em < 8 anos / < 25 kg (reduz energia para ~50-75 J). Se indisponível, usar DAE adulto. Desfibrilhação manual pediátrica: 4 J/kg (bifásico), escalando para 4-8 J/kg nos choques seguintes.",
@@ -86,7 +86,7 @@
       "abreviatura": "OVACE",
       "categoria": "SBV",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Bloqueio parcial ou total da via aérea por um corpo estranho. Obstrução grave: incapacidade de tossir, falar ou respirar eficazmente.",
       "detalhes": "Consciente adulto: 5 pancadas interescapulares + 5 compressões abdominais (Heimlich). Lactente: 5 pancadas nas costas + 5 compressões torácicas. Inconsciente: iniciar RCP.",
@@ -102,7 +102,7 @@
       "abreviatura": "PLS",
       "categoria": "SBV",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Posição de recuperação que mantém a via aérea aberta e previne a aspiração em doente inconsciente com respiração espontânea e sem suspeita de trauma vertebral.",
       "termos_relacionados": [
@@ -117,7 +117,7 @@
       "abreviatura": "ROSC",
       "categoria": "SAV",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Restabelecimento de actividade cardíaca organizada com perfusão detectável. Evidenciado por pulso palpável, subida de ETCO2 ≥ 35 mmHg ou traçado no monitor.",
       "detalhes": "Após ROSC: evitar hipoxia (SpO2 94-98%), evitar hipotensão (TAS > 90 mmHg), controlo de temperatura. O TAS reconhece ROSC pela presença de pulso central e movimentos espontâneos e comunica ao CODU.",
@@ -134,7 +134,7 @@
       "abreviatura": "IOT",
       "categoria": "SAV",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Introdução de tubo endotraqueal pela boca, através das cordas vocais, até à traqueia. Garante via aérea definitiva e protegida.",
       "detalhes": "Em contexto INEM, IOT é realizada pelo enfermeiro SIV (com ISR sob protocolo PAA) ou médico VMER. O TAE domina os passos do procedimento, confirma a posição e ventila — mas não intuba de forma autónoma. Confirmar posição: capnografia, auscultação bilateral, visualização directa. Fixar o tubo. Registar profundidade na comissura labial.",
@@ -152,7 +152,7 @@
       "abreviatura": "ETCO2",
       "categoria": "SAV",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Monitorização contínua da concentração de CO2 no ar expirado. Valor normal: 35-45 mmHg. Indispensável para confirmação de IOT e monitorização de RCP.",
       "detalhes": "Durante RCP: ETCO2 < 10 mmHg indica má qualidade das compressões. Subida súbita ≥ 35 mmHg sugere ROSC.",
@@ -169,7 +169,7 @@
       "abreviatura": "IO",
       "categoria": "SAV",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Via de acesso vascular através da cavidade medular do osso, usada quando o acesso venoso periférico é impossível ou demorado. Permite administração de fármacos e fluidos.",
       "detalhes": "Locais preferidos: tíbia proximal, úmero proximal, esterno (adulto). Confirmar posição antes de infundir. Flush com SF.",
@@ -185,7 +185,7 @@
       "abreviatura": null,
       "categoria": "SAV",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Dispositivo de via aérea colocado acima das cordas vocais, sem necessidade de laringoscopia directa. Inclui máscara laríngea (LMA) e I-gel.",
       "detalhes": "Alternativa à IOT ou enquanto se prepara para tentar IOT. Não protege totalmente contra aspiração.",
@@ -202,7 +202,7 @@
       "abreviatura": "CVS",
       "categoria": "SAV",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Choque eléctrico sincronizado com a onda R do ECG, usado em taquiarritmias com pulso e compromisso hemodinâmico. Difere da desfibrilhação por ser sincronizado.",
       "detalhes": "Em INEM, a cardioversão sincronizada autónoma é competência do enfermeiro SIV (PAA) ou médico VMER. O TAE pode executar o choque sob ordem directa do médico VMER ou após transmissão de protocolo do CODU. Indicações: FA instável, Flutter, TPSV, TV com pulso. Energia inicial: 100-200 J bifásico.",
@@ -220,7 +220,7 @@
       "abreviatura": null,
       "categoria": "SAV",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Choque eléctrico não sincronizado destinado a terminar ritmos caóticos (FV, TVSP) e permitir o restabelecimento de ritmo organizado.",
       "detalhes": "Energia: 200 J bifásico (ou conforme fabricante). Retomar RCP imediatamente após o choque sem verificar pulso.",
@@ -238,7 +238,7 @@
       "abreviatura": "ABCDE",
       "categoria": "Avaliação",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Algoritmo estruturado de avaliação e tratamento imediato: Airway (Via aérea), Breathing (Ventilação), Circulation (Circulação), Disability (Neurológico), Exposure (Exposição).",
       "detalhes": "Tratar cada problema antes de avançar para a letra seguinte. Reavaliar após cada intervenção.",
@@ -256,7 +256,7 @@
       "abreviatura": "GCS",
       "categoria": "Avaliação",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Escala de avaliação neurológica com três componentes: abertura ocular (1-4), resposta verbal (1-5), resposta motora (1-6). Total: 3-15.",
       "detalhes": "GCS ≤ 8: considerar via aérea avançada. GCS < 14: alteração do estado de consciência. Documentar componentes individualmente (ex: O3V4M5).",
@@ -273,7 +273,7 @@
       "abreviatura": "AVDS",
       "categoria": "Avaliação",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Escala rápida de avaliação do nível de consciência. A — responde espontaneamente; V — responde a estímulo verbal; D — responde a estímulo doloroso; S — sem resposta.",
       "termos_relacionados": [
@@ -288,7 +288,7 @@
       "abreviatura": "SAMPLE",
       "categoria": "Avaliação",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Mnemónica para anamnese: Sinais e sintomas, Alergias, Medicação habitual, Patologias conhecidas (Past history), Last meal (última refeição), Eventos que levaram à situação.",
       "termos_relacionados": [
@@ -303,7 +303,7 @@
       "abreviatura": "OPQRST",
       "categoria": "Avaliação",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Mnemónica para caracterização da dor/queixa: Onset (início), Provocação/Paliation, Qualidade, Radiação, Severidade (0-10), Time (duração/evolução).",
       "termos_relacionados": [
@@ -318,7 +318,7 @@
       "abreviatura": "SV",
       "categoria": "Avaliação",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Parâmetros fisiológicos que reflectem o estado hemodinâmico e respiratório. Incluem: FC, FR, TA, SpO2, temperatura, ETCO2, glicemia capilar.",
       "detalhes": "Valores normais adulto: FC 60-100 bpm, FR 12-20 cpm, TAS 100-140 mmHg, SpO2 ≥ 95%, Temp 36-37.5°C.",
@@ -337,7 +337,7 @@
       "abreviatura": "FC",
       "categoria": "Avaliação",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Número de batimentos cardíacos por minuto. Normal adulto: 60-100 bpm. Taquicardia > 100 bpm. Bradicardia < 60 bpm.",
       "termos_relacionados": [
@@ -353,7 +353,7 @@
       "abreviatura": "FR",
       "categoria": "Avaliação",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Número de ciclos respiratórios por minuto. Normal adulto: 12-20 cpm. Taquipneia > 20 cpm. Bradipneia < 12 cpm. Apneia: ausência de respiração.",
       "termos_relacionados": [
@@ -369,7 +369,7 @@
       "abreviatura": "TA",
       "categoria": "Avaliação",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Pressão exercida pelo sangue nas paredes arteriais. Expressa em sistólica/diastólica (mmHg). Normal adulto: 100-140/60-90 mmHg. Hipotensão: TAS < 90 mmHg.",
       "termos_relacionados": [
@@ -385,7 +385,7 @@
       "abreviatura": "SpO2",
       "categoria": "Avaliação",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Percentagem de hemoglobina saturada com oxigénio, medida por oximetria de pulso. Normal: ≥ 95%. Hipoxemia: < 94%. Valores não fiáveis em má perfusão periférica, intoxicação por CO ou anemia grave.",
       "termos_relacionados": [
@@ -401,7 +401,7 @@
       "abreviatura": "START",
       "categoria": "Triagem",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Simple Triage And Rapid Treatment. Algoritmo de triagem em IMV baseado em três parâmetros sequenciais: Respiração → Perfusão (TRC ou pulso radial) → Consciência (obedece a ordens simples). Classifica vítimas em: Verde (P3), Amarelo (P2), Vermelho (P1) e Preto (P0).",
       "detalhes": "PASSO 1 — Ordenar todas as vítimas que conseguem andar para se afastarem: → VERDES (P3, minor). PASSO 2 — Para quem não anda: abrir VA. Sem respiração após desobstrução → PRETO (P0, expectante). Com respiração FR > 30/min → VERMELHO (P1, imediato). PASSO 3 — FR ≤ 30: avaliar TRC. TRC > 2s (ou pulso radial ausente) → VERMELHO. PASSO 4 — TRC ≤ 2s: avaliar consciência. Não obedece a ordens simples → VERMELHO. Obedece a ordens simples → AMARELO (P2, urgente).",
@@ -418,7 +418,7 @@
       "abreviatura": "IMV",
       "categoria": "Triagem",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Evento com número de vítimas que excede ou ameaça exceder a capacidade de resposta imediata dos meios disponíveis no local. Activa procedimentos específicos de triagem e gestão.",
       "detalhes": "Comunicar ao CODU via METHANE. Estabelecer: Posto de Comando, Área de Triagem, Área de Tratamento, Área de Evacuação.",
@@ -436,7 +436,7 @@
       "abreviatura": "METHANE",
       "categoria": "Comunicações",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Mnemónica para reporte estruturado de IMV: My call sign, Exact location, Type of incident, Hazards, Access, Number of casualties, Emergency services required.",
       "termos_relacionados": [
@@ -452,7 +452,7 @@
       "abreviatura": "SBAR",
       "categoria": "Comunicações",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Ferramenta de comunicação estruturada para transferência de doente: Situation (situação actual), Background (antecedentes), Assessment (avaliação), Recommendation (recomendação/necessidade).",
       "termos_relacionados": [
@@ -467,7 +467,7 @@
       "abreviatura": "CODU",
       "categoria": "Comunicações",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Central de regulação médica do INEM responsável pela gestão e coordenação das emergências pré-hospitalares, orientação dos doentes e activação de meios.",
       "termos_relacionados": [
@@ -482,7 +482,7 @@
       "abreviatura": "SCA",
       "categoria": "Cardiologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Espectro de condições causadas por redução aguda do fluxo coronário. Inclui angina instável, NSTEMI e STEMI. Apresentação típica: dor precordial opressiva com irradiação.",
       "detalhes": "Pré-hospitalar: AAS 300 mg VO, O2 se SpO2 < 94%, ECG 12 derivações, acesso EV, analgesia, transporte urgente.",
@@ -500,7 +500,7 @@
       "abreviatura": "STEMI",
       "categoria": "Cardiologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Oclusão total de artéria coronária com necrose miocárdica transmural. ECG: elevação do segmento ST ≥ 1 mm em ≥ 2 derivações contíguas ou BRE novo.",
       "detalhes": "Tempo porta-balão < 90 min. Activar CODU para pré-aviso hospitalar. Não atrasar transporte para repetir ECG.",
@@ -518,7 +518,7 @@
       "abreviatura": "FV",
       "categoria": "Cardiologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Arritmia caótica, desorganizada e sem débito cardíaco eficaz. Ritmo chocável. Causa mais comum de PCR súbita em adultos com doença coronária.",
       "detalhes": "Tratamento: desfibrilhação imediata + RCP. Cada minuto sem desfibrilhação reduz sobrevivência em 10%.",
@@ -536,7 +536,7 @@
       "abreviatura": "TVSP",
       "categoria": "Cardiologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Taquicardia ventricular rápida sem débito cardíaco eficaz. Ritmo chocável, tratado igual à FV.",
       "termos_relacionados": [
@@ -552,7 +552,7 @@
       "abreviatura": null,
       "categoria": "Cardiologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Ausência de actividade eléctrica cardíaca. Linha isoeléctrica no ECG. Ritmo não chocável. Prognóstico reservado.",
       "detalhes": "Confirmar em 2 derivações. Tratar com RCP + adrenalina. Investigar e tratar causas reversíveis (4H/4T).",
@@ -570,7 +570,7 @@
       "abreviatura": "AESP",
       "categoria": "Cardiologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Presença de actividade eléctrica cardíaca organizada sem pulso palpável. Ritmo não chocável. Investigar e tratar causas reversíveis.",
       "detalhes": "Causas (4H/4T): Hipoxia, Hipovolemia, Hipo/Hipercaliemia, Hipotermia / Pneumotórax hipertensivo, Tamponamento, Trombose (coronária/pulmonar), Tóxicos.",
@@ -587,7 +587,7 @@
       "abreviatura": "4H4T",
       "categoria": "Cardiologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Mnemónica das causas potencialmente reversíveis de PCR: Hipoxia, Hipovolemia, Hipo/Hipercaliemia, Hipotermia; Pneumotórax hipertensivo (Tension), Tamponamento, Trombose, Tóxicos.",
       "termos_relacionados": [
@@ -603,7 +603,7 @@
       "abreviatura": "FA",
       "categoria": "Cardiologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Arritmia supraventricular com actividade auricular desorganizada e resposta ventricular irregular. ECG: ausência de ondas P, intervalos RR irregulares.",
       "detalhes": "Com compromisso hemodinâmico: cardioversão eléctrica sincronizada. Sem compromisso: controlo de frequência.",
@@ -620,7 +620,7 @@
       "abreviatura": "AVC",
       "categoria": "Neurologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Interrupção súbita do fluxo sanguíneo cerebral por oclusão (isquémico, 85%) ou hemorragia (hemorrágico, 15%), causando défices neurológicos focais.",
       "detalhes": "Protocolo FAST. Janela terapêutica trombólise: 4,5 h. Pré-aviso hospitalar. Glicemia obrigatória (hipoglicemia pode mimetizar AVC).",
@@ -638,7 +638,7 @@
       "abreviatura": "FAST",
       "categoria": "Neurologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Mnemónica de rastreio de AVC: Face (assimetria facial), Arm (fraqueza de membro superior), Speech (alteração da fala), Time (registar hora de início dos sintomas).",
       "detalhes": "Qualquer sinal FAST positivo = suspeita de AVC = urgência extrema. Registar hora do último estado normal.",
@@ -654,7 +654,7 @@
       "abreviatura": "AIT",
       "categoria": "Neurologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Episódio transitório de disfunção neurológica por isquemia focal cerebral, sem enfarte estabelecido. Sintomas resolvem completamente, geralmente < 1 hora.",
       "detalhes": "Risco de AVC nas 48h seguintes é elevado. Tratar como emergência mesmo após resolução dos sintomas.",
@@ -670,7 +670,7 @@
       "abreviatura": null,
       "categoria": "Neurologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Crise epiléptica contínua com duração > 5 minutos ou duas ou mais crises sem recuperação completa da consciência entre elas.",
       "detalhes": "Tratamento pré-hospitalar TAE: Midazolam IM/IV ou Diazepam rectal. Monitorizar via aérea. Glicemia obrigatória.",
@@ -688,7 +688,7 @@
       "abreviatura": "TCE",
       "categoria": "Trauma",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Lesão cerebral resultante de força mecânica externa. Classificado por GCS: Ligeiro (13-15), Moderado (9-12), Grave (≤ 8).",
       "detalhes": "TCE grave: IOT precoce, evitar hipoxia e hipotensão (lesão secundária). SpO2 > 94%, TAS > 90 mmHg. Não hiperoxigenar. Evitar hipocapnia.",
@@ -705,7 +705,7 @@
       "abreviatura": "TVM",
       "categoria": "Trauma",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Lesão da coluna vertebral ou medula espinal por trauma. Risco de lesão neurológica permanente se movimentação inadequada.",
       "detalhes": "Imobilização em linha com colar cervical + plano duro ou colchão de vácuo. Indicado sempre que: mecanismo de alta energia, dor/sensibilidade na coluna, défice neurológico.",
@@ -722,7 +722,7 @@
       "abreviatura": null,
       "categoria": "Trauma",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Acumulação progressiva de ar sob pressão na cavidade pleural, causando colapso pulmonar e desvio do mediastino com compromisso hemodinâmico grave.",
       "detalhes": "Sinais: dificuldade respiratória extrema, hipotensão, JVD, desvio da traqueia (tardio), ausência de murmúrio vesicular unilateral. Tratamento TAE: descompressão por agulha (2º espaço intercostal, linha medioclavicular).",
@@ -739,7 +739,7 @@
       "abreviatura": null,
       "categoria": "Trauma",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Acumulação de líquido/sangue no saco pericárdico com compressão cardíaca e redução do débito. Tríade de Beck: hipotensão, JVD, sons cardíacos abafados.",
       "detalhes": "Causa de AESP. Tratamento definitivo: pericardiocentese (hospitalar). Pré-hospitalar: fluidos EV, transporte urgente.",
@@ -756,7 +756,7 @@
       "abreviatura": null,
       "categoria": "Trauma",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Estado de hipoperfusão tecidual resultante de perda de volume sanguíneo. Classes I-IV conforme % de sangue perdido.",
       "detalhes": "Controlo de hemorragia externa: pressão directa, tourniquet, penso hemostático. Reposição EV TAE: SF 250 ml bolus, reavaliar. Evitar hemodiluição excessiva.",
@@ -773,7 +773,7 @@
       "abreviatura": "TQ",
       "categoria": "Trauma",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Dispositivo de compressão circunferencial aplicado nos membros para controlo de hemorragia grave que não responde à pressão directa. Registar sempre hora de aplicação.",
       "detalhes": "Aplicar a 5-7 cm da ferida. Apertar até parar hemorragia e perder pulso distal. Não remover pré-hospitalar. Registar hora.",
@@ -789,7 +789,7 @@
       "abreviatura": null,
       "categoria": "Trauma",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Lesão tecidular por exposição a calor, electricidade, produtos químicos ou radiação. Classificada por profundidade (1º, 2º, 3º grau) e extensão (Regra dos 9).",
       "detalhes": "Arrefecimento com água corrente 15-20 min (água morna, não gelada). Queimaduras > 10% SCQ: ressuscitação EV. Cobrir com penso não aderente. Analgesia.",
@@ -806,7 +806,7 @@
       "abreviatura": "PTS",
       "categoria": "Pediátrico",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Sistema de pontuação para avaliação da gravidade do trauma pediátrico. Avalia: peso, via aérea, PA sistólica, SNC, fracturas abertas, lacerações cutâneas.",
       "termos_relacionados": [
@@ -821,7 +821,7 @@
       "abreviatura": "TAP",
       "categoria": "Pediátrico",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Ferramenta de avaliação rápida pediátrica com três componentes observados à distância: Aparência (tónus, interactividade, choro), Trabalho respiratório (esforço, ruídos), Circulação cutânea (cor da pele).",
       "termos_relacionados": [
@@ -836,7 +836,7 @@
       "abreviatura": null,
       "categoria": "Pediátrico",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Convulsão associada a febre (> 38°C) em crianças entre 6 meses e 5 anos, sem infecção do SNC ou causa metabólica identificada.",
       "detalhes": "Geralmente autolimitada < 5 min. Se > 5 min ou recorrente: midazolam IM/intranasal ou diazepam rectal. Excluir meningite.",
@@ -853,7 +853,7 @@
       "abreviatura": "APGAR",
       "categoria": "Obstétrico",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Score de avaliação do recém-nascido ao 1º e 5º minuto: Aparência (cor), Pulso (FC), Grimace (reflexo), Actividade (tónus), Respiração. 0-2 por parâmetro. Total: 0-10.",
       "detalhes": "≥ 7: normal. 4-6: depressão moderada. ≤ 3: depressão grave, reanimação neonatal.",
@@ -869,7 +869,7 @@
       "abreviatura": null,
       "categoria": "Metabólico",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Reacção alérgica sistémica grave e potencialmente fatal com compromisso hemodinâmico e/ou respiratório. Mediada por IgE.",
       "detalhes": "Tratamento: Adrenalina IM 0,5 mg (coxa anterolateral). O2. Posição supina com membros elevados. Acesso EV. Fluidos. Anti-histamínico e corticóide (adjuvantes).",
@@ -886,7 +886,7 @@
       "abreviatura": null,
       "categoria": "Metabólico",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Glicemia capilar < 70 mg/dL com ou sem sintomas. Sintomas: tremor, sudorese, confusão, convulsão, coma.",
       "detalhes": "Consciente: glicose oral. Inconsciente TAS: posição lateral + transporte. TAE: Glucose 30% IV 50-100 ml ou Glucagom 1 mg IM.",
@@ -903,7 +903,7 @@
       "abreviatura": null,
       "categoria": "Metabólico",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Glicemia capilar elevada (> 180 mg/dL). Pode manifestar-se como cetoacidose diabética (CAD) ou estado hiperglicémico hiperosmolar (EHH).",
       "detalhes": "CAD: glicemia alta + cetonúria + acidose. EHH: glicemia muito alta, sem cetose marcada, desidratação extrema. Ambos: ressuscitação hídrica + transporte.",
@@ -920,7 +920,7 @@
       "abreviatura": null,
       "categoria": "Farmacologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Catecolamina endógena com efeito alfa e beta adrenérgico. Primeira linha em PCR (1 mg IV/IO a cada 3-5 min) e anafilaxia (0,5 mg IM).",
       "detalhes": "PCR: 1 mg EV/IO. Anafilaxia: 0,5 mg IM coxa anterolateral. Pode repetir a cada 5 min.",
@@ -937,7 +937,7 @@
       "abreviatura": null,
       "categoria": "Farmacologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Antiarrítmico classe III. Usado em PCR refractária por FV/TVSP: 1ª dose 300 mg IV bolus após 3º choque; 2ª dose 150 mg IV após 5º choque. Também usado em taquiarritmias com pulso (150 mg IV em 10 min).",
       "termos_relacionados": [
@@ -954,7 +954,7 @@
       "abreviatura": null,
       "categoria": "Farmacologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Anticolinérgico. Indicada em bradicardia sintomática (0,5 mg IV, repetir até 3 mg). Não usada em PCR com assistolia/AESP nas guidelines actuais.",
       "termos_relacionados": [
@@ -969,7 +969,7 @@
       "abreviatura": null,
       "categoria": "Farmacologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Benzodiazepínico de acção rápida. Usado em convulsões e sedação. Dose adulto: 5-10 mg IM (ou 0,1 mg/kg IV). Dose pediátrica: 0,1-0,2 mg/kg IM/IN (máx 10 mg). Pré-medicação para ISR: 0,05-0,1 mg/kg IV.",
       "termos_relacionados": [
@@ -986,7 +986,7 @@
       "abreviatura": null,
       "categoria": "Farmacologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Antagonista dos receptores opioides. Reverte intoxicação/overdose por opioides (morfina, heroína, fentanil). Dose: 0,4-2 mg IV/IM/IN. Duração de acção < 90 min.",
       "detalhes": "Vigiar recorrência de depressão respiratória. Duração de acção pode ser inferior à do opioide ingerido.",
@@ -1004,7 +1004,7 @@
       "abreviatura": "AAS",
       "categoria": "Farmacologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Antiagregante plaquetar. Administrado em SCA (300 mg mastigado) se não contraindicado. Reduz mortalidade no EAM.",
       "termos_relacionados": [
@@ -1020,7 +1020,7 @@
       "abreviatura": null,
       "categoria": "Farmacologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Solução hipertónica de glicose para tratamento IV de hipoglicemia grave em doente sem acesso oral. Dose: 50-100 ml IV lento.",
       "termos_relacionados": [
@@ -1035,7 +1035,7 @@
       "abreviatura": "SF 0,9%",
       "categoria": "Farmacologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Solução cristalóide isotónica (NaCl 0,9%). Fluido de primeira linha para ressuscitação endovenosa em emergência pré-hospitalar.",
       "termos_relacionados": [
@@ -1050,7 +1050,7 @@
       "abreviatura": null,
       "categoria": "Equipamentos",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Monitor não invasivo de SpO2 e FC por espectrometria de absorção de luz. Limitações: má perfusão periférica, intoxicação por CO, pigmentação da pele, verniz de unhas.",
       "termos_relacionados": [
@@ -1065,7 +1065,7 @@
       "abreviatura": "ECG 12D",
       "categoria": "Equipamentos",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Registo da actividade eléctrica cardíaca em 12 planos. Essencial no diagnóstico de SCA, arritmias e distúrbios de condução. Meta pré-hospitalar: < 10 min após contacto.",
       "termos_relacionados": [
@@ -1081,7 +1081,7 @@
       "abreviatura": "Ambu",
       "categoria": "Equipamentos",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Dispositivo de ventilação manual composto por máscara facial, balão auto-insuflável e válvula unidireccional. Permite ventilação com ar ambiente ou O2 suplementar.",
       "detalhes": "Volume corrente adulto: 500-600 ml (compressão parcial do balão). Frequência: 10-12 insuflações/min. Com IOT: 1 insuflação a cada 6 seg.",
@@ -1098,7 +1098,7 @@
       "abreviatura": "TOF",
       "categoria": "Equipamentos",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Tubo rígido inserido pela boca para manter a via aérea aberta ao impedir a língua de obstruir a orofaringe. Só usado em doente inconsciente sem reflexo de vómito.",
       "detalhes": "Tamanho: distância lóbulo auricular-comissura labial. Inserir com curvatura para cima, rodar 180° ao passar os incisivos.",
@@ -1114,7 +1114,7 @@
       "abreviatura": null,
       "categoria": "Equipamentos",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Dispositivo de imobilização da coluna cervical. Limita a mobilidade cervical mas não a elimina completamente. Deve ser complementado com imobilização lateral da cabeça.",
       "detalhes": "Medir tamanho antes de aplicar. Colocar em linha com a coluna. Não apertar excessivamente.",
@@ -1131,7 +1131,7 @@
       "abreviatura": null,
       "categoria": "Equipamentos",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Dispositivo de imobilização que molda ao contorno do doente por extracção de ar. Oferece imobilização de corpo inteiro mais confortável que o plano duro. Preferido no TVM.",
       "termos_relacionados": [
@@ -1147,7 +1147,7 @@
       "abreviatura": "KED",
       "categoria": "Equipamentos",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Kendrick Extrication Device. Dispositivo semi-rígido de imobilização para extricação de vítimas sentadas (ex: veículos). Imobiliza coluna cervical e torácica durante a extricação.",
       "termos_relacionados": [
@@ -1163,7 +1163,7 @@
       "abreviatura": null,
       "categoria": "Equipamentos",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Penso que sela completamente uma ferida torácica aberta (pneumotórax aberto). Idealmente com válvula unidireccional para prevenir pneumotórax hipertensivo.",
       "detalhes": "Aplicar em expiração. Selar 3 lados se não tiver válvula. Vigiar sinais de pneumotórax hipertensivo.",
@@ -1179,7 +1179,7 @@
       "abreviatura": null,
       "categoria": "Equipamentos",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Dispositivo para medição de glicemia capilar. Obrigatório em toda a avaliação de doente com alteração do estado de consciência, convulsão, suspeita de AVC ou coma.",
       "termos_relacionados": [
@@ -1195,7 +1195,7 @@
       "abreviatura": null,
       "categoria": "Farmacologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Hormona que promove glicogenólise hepática, elevando a glicemia. Alternativa à glucose IV quando não há acesso venoso em hipoglicemia grave. Dose: 1 mg IM.",
       "termos_relacionados": [
@@ -1210,7 +1210,7 @@
       "abreviatura": "EAP",
       "categoria": "Respiratório",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Acumulação de líquido nos alvéolos pulmonares por aumento da pressão hidrostática (origem cardíaca) ou lesão da membrana alveolar. Apresenta-se com dispneia intensa, crepitações bilaterais, SpO2 baixa.",
       "detalhes": "Posição sentada. O2 alto débito. TAE: CPAP/VNI, furosemida IV, nitratos sublinguais se TA permiti.",
@@ -1227,7 +1227,7 @@
       "abreviatura": null,
       "categoria": "Respiratório",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Contracção da musculatura lisa brônquica com redução do calibre das vias aéreas, causando dificuldade respiratória e sibilância. Presente na asma e DPOC agudizado.",
       "detalhes": "Tratamento: Salbutamol inalado (nebulização ou câmara expansora). TAE: Ipratrópio, corticóide IV se grave.",
@@ -1244,7 +1244,7 @@
       "abreviatura": null,
       "categoria": "Respiratório",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Exacerbação de asma com SpO2 < 92%, FR > 25 cpm, FC > 110 bpm, incapacidade de falar em frases completas ou uso de músculos acessórios.",
       "detalhes": "Risco de vida: silêncio auscultatório, cianose, exaustão, confusão. Tratamento: O2, Salbutamol nebulizado, corticóide IV, Mg SO4 IV TAE.",
@@ -1261,7 +1261,7 @@
       "abreviatura": "TEP",
       "categoria": "Respiratório",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Oclusão da artéria pulmonar ou seus ramos por êmbolo, geralmente de origem venosa (TVP). Apresentação: dispneia súbita, dor pleurítica, taquicardia, hipoxemia.",
       "detalhes": "TEP maciço: choque obstrutivo, PCR. Suspeitar quando AESP sem causa óbvia. Trombólise em PCR por TEP provável.",
@@ -1278,7 +1278,7 @@
       "abreviatura": null,
       "categoria": "Metabólico",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Temperatura corporal central < 35°C. Ligeira: 32-35°C. Moderada: 28-32°C. Grave: < 28°C. Pode causar PCR refractária.",
       "detalhes": "Princípio: 'não está morto até estar quente e morto'. RCP contínua até reaquecimento hospitalar. ERC 2021: < 30°C → não administrar adrenalina IV; 30-35°C → adrenalina com intervalos dobrados (cada 6-10 min). Não usar adrenalina em PCR hipotérmica com T < 30°C.",
@@ -1295,7 +1295,7 @@
       "abreviatura": null,
       "categoria": "Avaliação",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Estado de hipoperfusão tecidular global com falência do metabolismo celular aeróbio. Tipos: hipovolémico, distributivo (séptico, anafiláctico, neurogénico), obstrutivo, cardiogénico.",
       "detalhes": "Sinais comuns: taquicardia, hipotensão, alteração do estado de consciência, pele fria/pálida/marmórea, TRC > 2 s.",
@@ -1313,7 +1313,7 @@
       "abreviatura": "TRC",
       "categoria": "Avaliação",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Tempo necessário para o leito ungueal recuperar a cor após compressão de 5 segundos. Normal: < 2 segundos. TRC > 2 s sugere hipoperfusão periférica.",
       "detalhes": "Avaliar em ambiente aquecido. Menos fiável em idosos e ambientes frios.",
@@ -1329,7 +1329,7 @@
       "abreviatura": null,
       "categoria": "Avaliação",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Diferença entre tensão arterial sistólica e diastólica. Normal: 40 mmHg. Pressão de pulso estreita (< 25 mmHg) sugere baixo débito cardíaco (tamponamento, ICC grave).",
       "termos_relacionados": [
@@ -1344,7 +1344,7 @@
       "abreviatura": null,
       "categoria": "Trauma",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Técnica de remoção de vítima encarcerada (veículo, escombros) com manutenção da imobilização da coluna vertebral. Pode ser rápida (doente instável) ou controlada (doente estável).",
       "termos_relacionados": [
@@ -1360,7 +1360,7 @@
       "abreviatura": "VNI",
       "categoria": "SAV",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Suporte ventilatório mecânico por interface facial sem intubação. Modalidades pré-hospitalares: CPAP (pressão contínua) e BiPAP (pressões inspiratória e expiratória diferentes).",
       "detalhes": "Indicações: EAP cardiogénico, DPOC agudizado com hipercapnia. Contraindicações: PCR, vómito activo, trauma facial.",
@@ -1377,7 +1377,7 @@
       "abreviatura": null,
       "categoria": "Farmacologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Opioide sintético de acção rápida (2-3 min) e curta duração. Analgésico de eleição pré-hospitalar por via IV/IM/IN. Dose: 1-2 mcg/kg IV.",
       "termos_relacionados": [
@@ -1393,7 +1393,7 @@
       "abreviatura": null,
       "categoria": "Farmacologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Opioide de referência para analgesia intensa. Início de acção IV: 5 min. Usado em SCA, trauma grave, EAP (vasodilatador venoso). Dose: 2-5 mg IV, titular.",
       "termos_relacionados": [
@@ -1410,7 +1410,7 @@
       "abreviatura": null,
       "categoria": "Farmacologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Antiarrítmico de acção ultrabreve que bloqueia o nódulo AV. Usado em TPSV com pulso e hemodinâmica estável. Dose: 6 mg IV rápido (flush imediato). Se sem resposta: 12 mg (2ª dose). Se sem resposta: 12 mg (3ª e última dose). Total máximo: 30 mg.",
       "detalhes": "Administrar em veia de grande calibre (antecubital). Seguido imediatamente de flush 20 ml SF rápido. Avisar doente de sensação transitória de mal-estar (rubor, dispneia, dor torácica — dura < 30 seg).",
@@ -1426,7 +1426,7 @@
       "abreviatura": null,
       "categoria": "Farmacologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Vasodilatador venoso e coronário. Usado em angina e SCA para alívio da dor. Contraindicado se TAS < 90 mmHg, uso recente de inibidores da PDE5, ou infarto direito.",
       "termos_relacionados": [
@@ -1442,7 +1442,7 @@
       "abreviatura": null,
       "categoria": "Obstétrico",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Situação em que o parto ocorre fora do ambiente hospitalar. Preparar ambiente, kit de parto, protecção com luvas e avental. Não retardar parto para transporte se cabeça visível.",
       "detalhes": "Suportar cabeça gentilmente. Verificar circular do cordão. Aspirar boca e narinas. Clampir cordão em 2 locais. APGAR ao 1º e 5º min.",
@@ -1459,7 +1459,7 @@
       "abreviatura": null,
       "categoria": "Obstétrico",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Síndrome obstétrico após 20ª semana de gestação com hipertensão (≥ 140/90) + proteinúria ou disfunção de órgão-alvo. Risco de eclâmpsia (convulsões) e AVC.",
       "detalhes": "Transporte imediato. Decúbito lateral esquerdo. TAE: Sulfato de magnésio IV em eclâmpsia.",
@@ -1476,7 +1476,7 @@
       "abreviatura": null,
       "categoria": "Obstétrico",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Convulsões tónico-clónicas em grávida com pré-eclâmpsia, sem causa identificada. Emergência obstétrica com risco materno e fetal.",
       "detalhes": "Decúbito lateral esquerdo. O2. Proteger cabeça. TAE: Sulfato de magnésio IV.",
@@ -1493,7 +1493,7 @@
       "abreviatura": null,
       "categoria": "Metabólico",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Disfunção orgânica potencialmente fatal causada por resposta desregulada do hospedeiro à infecção. Critérios NEWS2 ou qSOFA pré-hospitalar.",
       "detalhes": "Suspeitar: temperatura alta ou baixa + foco infeccioso + alteração do estado mental. Bundles: O2, acesso EV, fluidos, colher hemoculturas, antibiótico (hospitalar).",
@@ -1510,7 +1510,7 @@
       "abreviatura": "qSOFA",
       "categoria": "Avaliação",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Quick SOFA: ferramenta de rastreio de sepsis pré-hospitalar. Pontuação ≥ 2 sugere sepsis: FR ≥ 22 cpm (1 ponto) + alteração do estado de consciência (1 ponto) + TAS ≤ 100 mmHg (1 ponto).",
       "termos_relacionados": [
@@ -1525,7 +1525,7 @@
       "abreviatura": "Intoxicação CO",
       "categoria": "Metabólico",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Ligação do CO à hemoglobina (carboxihemoglobina) com bloqueio do transporte de O2. SpO2 de pulso normal mas falsa. Sintomas: cefaleia, náuseas, confusão, coma.",
       "detalhes": "Suspeitar em múltiplas vítimas num mesmo espaço fechado. Tratamento: O2 a 100% por máscara com reservatório. Oximetria de pulso não fiável.",
@@ -1542,7 +1542,7 @@
       "abreviatura": null,
       "categoria": "Metabólico",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Intoxicação por excesso de opioides (heroína, morfina, fentanil, metadona). Tríade clássica: depressão respiratória + miose + consciência diminuída.",
       "detalhes": "Abrir via aérea. O2. Naloxona 0,4-2 mg IM/IV/IN. Repetir cada 2-3 min até resposta. Vigiar recorrência.",
@@ -1559,7 +1559,7 @@
       "abreviatura": null,
       "categoria": "Trauma",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Choque distributivo por perda do tónus vasomotor simpático após lesão medular (T6 ou acima). Característica: hipotensão + bradicardia (ausência de taquicardia compensatória).",
       "detalhes": "Distinto de choque hemorrágico (que tem taquicardia). Tratamento: fluidos + vasopressores (atropina para bradicardia).",
@@ -1576,7 +1576,7 @@
       "abreviatura": "SIRS",
       "categoria": "Avaliação",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Resposta inflamatória inespecífica. Critérios: temperatura > 38°C ou < 36°C, FC > 90 bpm, FR > 20 cpm, leucocitose/leucopenia. Base para identificação de sepsis.",
       "termos_relacionados": [
@@ -1591,7 +1591,7 @@
       "abreviatura": null,
       "categoria": "Neurologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Assimetria do diâmetro pupilar. No trauma craniano pode indicar herniação cerebral ipsilateral (pupila dilatada e arreactiva). Avaliar simetria, tamanho e reactividade à luz.",
       "termos_relacionados": [
@@ -1607,7 +1607,7 @@
       "abreviatura": null,
       "categoria": "Neurologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Deslocamento de estruturas cerebrais através de compartimentos intracranianos por hipertensão intracraniana grave. Sinal precoce: anisocoria. Sinal tardio: Tríade de Cushing.",
       "detalhes": "Tríade de Cushing: hipertensão + bradicardia + alteração respiratória. Sinal tardio e gravíssimo. Hiperventilação controlada de emergência (alvo ETCO2 30-35 mmHg / PaCO2 30-35 mmHg) como medida de ponte para reduzir HIC transitoriamente. Não usar PaCO2 < 30 mmHg (vasoconstrição excessiva).",
@@ -1624,7 +1624,7 @@
       "abreviatura": null,
       "categoria": "Obstétrico",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Procedimentos de estabilização do recém-nascido com adaptação neonatal deficiente: secar, estimular, posicionar, avaliar respiração e FC. APGAR < 7 ao 1º min.",
       "detalhes": "FC < 100 bpm: ventilação com pressão positiva. FC < 60 apesar de ventilação: compressões torácicas neonatais (3:1). Temperatura: manter aquecido.",
@@ -1640,7 +1640,7 @@
       "abreviatura": null,
       "categoria": "Trauma",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Estabilização de fractura ou suspeita de fractura para prevenir agravamento da lesão e dor. Inclui articulações acima e abaixo da lesão. Verificar pulso, sensibilidade e mobilidade distais.",
       "detalhes": "Tracção suave antes de imobilizar se compromisso neurovascular distal. Documentar estado neurovascular antes e depois.",
@@ -1657,7 +1657,7 @@
       "abreviatura": "CVP",
       "categoria": "Equipamentos",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Acesso vascular periférico para administração de fluidos e fármacos. Calibres: 14G (laranja) a 20G (rosa). Maior calibre = maior débito de infusão. Preferir veias antecubitais em emergência.",
       "termos_relacionados": [
@@ -1672,7 +1672,7 @@
       "abreviatura": null,
       "categoria": "Respiratório",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Oxigenação tecidular insuficiente. Pode ser hipoxémica (SpO2 baixa), anémica, histotóxica (CO) ou estagnante (má perfusão). Causa de PCR por AESP.",
       "detalhes": "Sempre excluir e tratar antes de considerar outras causas de PCR. O2 é o tratamento de primeira linha.",
@@ -1689,7 +1689,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Sensação subjectiva de dificuldade respiratória ou falta de ar. Pode ser de esforço, repouso, ortopneia (decúbito) ou paroxística nocturna. Não é sinónimo de hipoxemia.",
       "detalhes": "Avaliar: início, duração, posição de alívio, sintomas associados. Escala de dispneia 0-10 ou escala MRC.",
@@ -1709,7 +1709,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Ruído respiratório agudo, predominantemente inspiratório, causado por obstrução parcial da via aérea superior (laringe ou traqueia). Sinal de urgência de via aérea.",
       "detalhes": "Causas: corpo estranho, edema laríngeo (anafilaxia), croup, epiglotite, trauma cervical. Não forçar abertura de boca em criança com estridor e febre alta (suspeita de epiglotite).",
@@ -1728,7 +1728,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Ruído respiratório musical de tonalidade aguda, predominantemente expiratório, produzido pelo estreitamento das vias aéreas inferiores. Frequente na asma e DPOC.",
       "detalhes": "Sibilância bilateral: asma/DPOC. Unilateral: corpo estranho, neoplasia. Sibilância ausente em crise grave (tórax silencioso = sinal de alarme).",
@@ -1746,7 +1746,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Ruídos adventícios descontínuos audíveis na auscultação pulmonar, resultantes da abertura de alvéolos colapsados ou presença de líquido. Finas: EAP/pneumonia. Grossas: DPOC/bronquiectasias.",
       "detalhes": "Crepitações bilaterais nas bases: EAP. Unilaterais: pneumonia, atelectasia. Distinguir de roncos (limpam com tosse).",
@@ -1763,7 +1763,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Retracção visível de tecidos moles durante a inspiração por uso de músculos acessórios. Indica aumento do esforço respiratório. Localização: intercostal, subcostal, supraclavicular, supraesternal.",
       "detalhes": "Quanto mais alta a localização, mais grave a obstrução. Tiragem supraesternal e supraclavicular indica obstrução alta (estridor associado).",
@@ -1781,7 +1781,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Movimento torácico oposto ao esperado durante a respiração. No volet costal: segmento do tórax colapsa na inspiração e expande na expiração. Na obstrução de VA alta: abdómen e tórax movem-se em oposição.",
       "termos_relacionados": [
@@ -1797,7 +1797,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Padrão respiratório com inspirações profundas, rápidas e regulares, sem pausas. Compensação respiratória de acidose metabólica grave (cetoacidose diabética, insuficiência renal).",
       "termos_relacionados": [
@@ -1813,7 +1813,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Padrão respiratório cíclico com amplitude crescente seguida de amplitude decrescente e períodos de apneia. Associado a TCE grave, AVC, insuficiência cardíaca avançada, hipoxia cerebral.",
       "termos_relacionados": [
@@ -1830,7 +1830,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Movimentos respiratórios irregulares, lentos e superficiais observados nos últimos momentos de vida ou após PCR. NÃO é respiração eficaz — tratar como apneia e iniciar RCP.",
       "detalhes": "Erro frequente: confundir respiração agonal com respiração normal e não iniciar RCP. Em caso de dúvida, iniciar manobras.",
@@ -1847,7 +1847,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Dispneia que surge ou agrava em decúbito dorsal e alivia na posição sentada ou semi-sentada. Indicativa de insuficiência cardíaca ou EAP.",
       "detalhes": "Quantificar por número de almofadas necessárias para dormir. Sinal de insuficiência cardíaca crónica descompensada.",
@@ -1864,7 +1864,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Expectoração de sangue proveniente do tracto respiratório inferior. Pode indicar TEP, tuberculose, neoplasia pulmonar, trauma torácico ou hemotórax.",
       "detalhes": "Distinguir de hematémese (sangue do tubo digestivo, geralmente escuro, associado a náuseas). Hemoptise maciça: ameaça à via aérea.",
@@ -1881,7 +1881,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Sintoma com múltiplas etiologias. Características importantes para diferenciação: localização, carácter (opressivo, lancinante, pleurítico), irradiação, relação com esforço/respiração, duração.",
       "detalhes": "Opressiva com irradiação: SCA. Lancinante com irradiação dorsal: dissecção aórtica. Pleurítica (piora com inspiração): TEP, pleurite, pneumotórax. Sempre ECG 12D.",
@@ -1900,7 +1900,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Dor torácica aguda que piora com a inspiração profunda, tosse ou movimentos. Causada por inflamação ou irritação da pleura. Associada a pleurite, pneumotórax, TEP, pneumonia.",
       "termos_relacionados": [
@@ -1916,7 +1916,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Percepção consciente dos batimentos cardíacos, descritas como 'coração a saltar', 'bater depressa' ou 'falhar'. Podem ser benignas (extrassístoles) ou indicar arritmia grave.",
       "detalhes": "Avaliar: início súbito ou gradual, regularidade, duração, sintomas associados (síncope, dispneia, dor torácica). ECG durante episódio é diagnóstico.",
@@ -1934,7 +1934,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Perda transitória de consciência por hipoperfusão cerebral global, com recuperação espontânea e completa. Causas: vasovagal (mais frequente), cardíaca, ortostática, neurológica.",
       "detalhes": "Síncope de esforço ou precedida de palpitações: suspeitar causa cardíaca (alto risco). Síncope vasovagal: desencadeada por dor/calor/emoção, precedida de pródromos.",
@@ -1952,7 +1952,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Sensação de desmaio iminente sem perda total de consciência. Sintomas: tonturas, visão turva, zumbidos, fraqueza generalizada, sudorese. Mesmas causas que a síncope.",
       "termos_relacionados": [
@@ -1968,7 +1968,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Dor de cabeça. Emergência quando: início súbito e explosivo ('a pior dor de cabeça da minha vida'), associada a febre + rigidez da nuca, défice neurológico, alteração da consciência ou trauma.",
       "detalhes": "Cefaleia em trovoada (thunderclap): suspeitar hemorragia subaracnóidea. Cefaleia + vómito em jacto + fotofobia + rigidez da nuca: suspeitar meningite.",
@@ -1986,7 +1986,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Resistência dolorosa à flexão passiva do pescoço. Sinal de irritação meníngea (meningite, hemorragia subaracnóidea). Ausente se doente inconsciente ou com TVM cervical.",
       "detalhes": "Associar a: cefaleia, febre, fotofobia, vómitos. Tríade meningítica: cefaleia + rigidez da nuca + fotofobia.",
@@ -2004,7 +2004,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Sinal de irritação meníngea: com o doente em decúbito dorsal e anca a 90°, a extensão do joelho causa dor e resistência. Positivo em meningite e hemorragia subaracnóidea.",
       "termos_relacionados": [
@@ -2020,7 +2020,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Sinal de irritação meníngea: flexão passiva do pescoço provoca flexão involuntária dos membros inferiores. Positivo em meningite e hemorragia subaracnóidea.",
       "termos_relacionados": [
@@ -2036,7 +2036,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Perturbação da linguagem por lesão das áreas corticais da fala. Afasia de expressão (Broca): doente entende mas não fala. Afasia de recepção (Wernicke): fala fluente mas sem sentido. Afasia global: ambas.",
       "detalhes": "Sinal FAST positivo. Distinguir de disartria (fala arrastada mas compreensível) e confusão mental.",
@@ -2053,7 +2053,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Dificuldade na articulação das palavras por disfunção dos músculos da fala, sem perturbação da compreensão. Fala arrastada, pastosa ou ininteligível. Presente em AVC, intoxicação, hipoglicemia.",
       "detalhes": "Distinguir de afasia: doente com disartria entende e sabe o que quer dizer, mas não articula correctamente.",
@@ -2071,7 +2071,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Paralisia (hemiplegia) ou fraqueza (hemiparesia) de metade do corpo, ipsilateral ou contralateral à lesão cerebral. Sinal FAST positivo (arm drift). Causas: AVC, TCE, tumor.",
       "detalhes": "Avaliar força de preensão bilateral. Desvio do braço estendido (pronator drift) é teste sensível para paresia subtil.",
@@ -2089,7 +2089,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Descoordenação do movimento sem fraqueza muscular. Marcha em 'bêbado', instabilidade, dismetria. Indica lesão cerebelosa ou vias cerebelosas. Presente em AVC posterior, intoxicação, hipoglicemia.",
       "termos_relacionados": [
@@ -2105,7 +2105,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Sensação ilusória de movimento (rotação) do próprio corpo ou do ambiente. Distinguir de tonturas (sensação de instabilidade sem rotação). Origem: periférica (labirinto) ou central (AVC cerebeloso/tronco).",
       "detalhes": "Vertigem central com sinais neurológicos: suspeitar AVC posterior — emergência. Vertigem periférica: benign, associada a movimentos da cabeça, sem sinais focais.",
@@ -2122,7 +2122,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Estado de alteração cognitiva com desorientação (tempo, espaço, pessoa), dificuldade de atenção e pensamento desorganizado. Pode ser aguda (delirium) ou crónica (demência). Sempre avaliar glicemia.",
       "detalhes": "Causas agudas: hipoglicemia, hipoxia, intoxicação, sépsis, AVC, TCE, convulsão pós-ictal, retenção urinária em idosos. Glicemia SEMPRE obrigatória.",
@@ -2141,7 +2141,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Estado de actividade motora e psíquica excessiva, muitas vezes com comportamento agressivo ou não cooperante. Pode ser orgânica (hipoxia, hipoglicemia, intoxicação, TCE) ou psiquiátrica.",
       "detalhes": "Excluir sempre causa orgânica antes de assumir causa psiquiátrica: SpO2, glicemia, temperatura, AVDS. Garantir segurança da equipa.",
@@ -2159,7 +2159,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Dilatação pupilar (diâmetro > 5 mm). Causas: simpaticomimético, antidepressivos tricíclicos, cocaína, anfetaminas, atropina, dor intensa, hipoxia grave, morte.",
       "detalhes": "Midríase bilateral e arreactiva em PCR indica provável paragem prolongada ou irreversibilidade (não isolar este sinal).",
@@ -2177,7 +2177,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Contracção pupilar (diâmetro < 2 mm). Causas: opioides, organofosforados, clonidina, pilocarpina, lesão pontina. Tríade opioide: miose + depressão respiratória + coma.",
       "detalhes": "Miose puntiforme bilateral com depressão respiratória: diagnóstico de presunção de overdose de opioides — administrar naloxona.",
@@ -2195,7 +2195,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Postura patológica com flexão dos membros superiores e extensão dos membros inferiores. Indica lesão acima do mesencéfalo (lesão cortical ou subcortical bilateral). GCS: M3.",
       "detalhes": "Menos grave que descerebração. Pode progredir para descerebração com agravamento da HIC.",
@@ -2213,7 +2213,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Postura patológica com extensão e rotação interna de todos os membros. Indica lesão ao nível do tronco cerebral (mesencéfalo/pons). GCS: M2. Prognóstico muito reservado.",
       "termos_relacionados": [
@@ -2230,7 +2230,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Equimose retroauricular (mastóide) que surge 24-48h após fractura da base do crânio. Sinal tardio — geralmente ausente no contexto pré-hospitalar agudo.",
       "termos_relacionados": [
@@ -2246,7 +2246,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Equimose periorbitária bilateral (periocular) que surge após fractura da base do crânio anterior. Sinal tardio (12-24h). Pode acompanhar rinorragia de LCR.",
       "termos_relacionados": [
@@ -2262,7 +2262,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Coloração azulada/violácea da pele e mucosas por aumento de hemoglobina desoxigenada. Periférica (extremidades frias): má circulação local. Central (lábios, língua): hipoxemia grave (SpO2 < 85%).",
       "detalhes": "Cianose central é sinal tardio e grave de hipoxemia. Ausente em anemia grave (SpO2 pode ser baixa sem cianose visível). Intoxicação CO: pele rosada, não cianótica.",
@@ -2280,7 +2280,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Coloração pálida da pele e mucosas por vasoconstrição periférica ou redução da hemoglobina. Sinal de choque, hemorragia, anemia ou hipotermia.",
       "detalhes": "Avaliar nas mucosas conjuntivais e palmares (mais fiável em peles escuras). Palidez + sudorese fria = choque compensado.",
@@ -2298,7 +2298,7 @@
       "abreviatura": "Livedo",
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Padrão reticular violáceo/azulado da pele causado por estase venular e hipoperfusão cutânea. Sinal de choque descompensado ou hipotermia. Mau prognóstico quando generalizado.",
       "termos_relacionados": [
@@ -2315,7 +2315,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Sudorese profusa, habitualmente fria, por activação simpática. Associada a SCA, choque, hipoglicemia, ansiedade extrema ou febre. 'Pele fria e húmida' é sinal clássico de choque.",
       "termos_relacionados": [
@@ -2332,7 +2332,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Acumulação anormal de líquido no espaço intersticial. Periférico (maléolos/tornozelos): insuficiência cardíaca, insuficiência venosa. Pulmonar: EAP. Generalizado (anasarca): síndrome nefrótico, cirrose.",
       "detalhes": "Edema com cacifo (pitting): deixa depressão à pressão digital. Edema mole e quente unilateral: TVP (suspeitar TEP).",
@@ -2350,7 +2350,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Edema profundo (derme e tecido subcutâneo) de início súbito, geralmente na face, lábios, língua, glote e extremidades. Ameaça à vida quando envolve a via aérea superior.",
       "detalhes": "Angioedema laríngeo = emergência. Adrenalina IM imediata. Distinguir: alérgico (com urticária) vs. hereditário (sem urticária, sem resposta a adrenalina).",
@@ -2368,7 +2368,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Erupção cutânea com pápulas eritematosas pruriginosas de bordos irregulares (pele de galinha elevada), migratórias. Frequente em reacções alérgicas. Pode acompanhar anafilaxia.",
       "detalhes": "Urticária isolada sem compromisso hemodinâmico ou respiratório: não é anafilaxia. Urticária + hipotensão/broncoespasmo/angioedema: anafilaxia.",
@@ -2385,7 +2385,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Petéquias: manchas vermelhas puntiformes < 3 mm que não desaparecem à pressão (vitropressão negativa). Púrpura: lesões maiores. Indicam hemorragia cutânea por trombocitopenia, vasculite ou infecção grave.",
       "detalhes": "Petéquias + febre + estado geral grave: suspeitar meningococcemia (emergência). Vitropressão: pressionar com copo transparente — se não desvanecer, vitropressão negativa.",
@@ -2402,7 +2402,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Temperatura corporal > 38°C (axilar) ou > 38,3°C (central). Resposta fisiológica a infecção, inflamação ou neoplasia. Hiperpirexia: > 40°C.",
       "detalhes": "Febre + rigidez da nuca + petéquias: meningococcemia (emergência, transporte imediato). Febre + hipotensão + confusão: sépsis.",
@@ -2420,7 +2420,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Temperatura corporal elevada por falha dos mecanismos de termorregulação (não por pirógenos). Inclui golpe de calor (T > 40°C + disfunção do SNC). Distinta da febre.",
       "detalhes": "Golpe de calor clássico: idosos em ambientes quentes. Golpe de calor de esforço: atletas. Tratamento: arrefecimento imediato (água fria, ventoinha). Benzodiazepínico se tremores.",
@@ -2437,7 +2437,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Tremores musculares involuntários com sensação de frio, acompanhando subida febril ou sépsis. Calafrios intensos com febre alta: sugestivo de bacteriemia.",
       "termos_relacionados": [
@@ -2452,7 +2452,7 @@
       "abreviatura": "N/V",
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Náusea: sensação de vómito iminente. Vómito: expulsão forçada do conteúdo gástrico. Em emergência: relevantes pelo risco de aspiração e como sinal de gravidade (SCA, HIC, toxicologia).",
       "detalhes": "Vómito em jacto sem náusea prévia: sugestivo de hipertensão intracraniana. Hematémese: vómito com sangue — causa GI grave. Proteger via aérea.",
@@ -2470,7 +2470,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Vómito com sangue vivo (vermelho) ou em 'borra de café' (sangue digerido), indicando hemorragia digestiva alta (esófago, estômago, duodeno). Emergência com risco de choque.",
       "detalhes": "Sangue vivo: hemorragia activa proximal. Borra de café: hemorragia mais lenta ou distal ao piloro. Distinguir de hemoptise (sangue espumoso, precedido de tosse).",
@@ -2487,7 +2487,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Fezes negras, brilhantes, pastosas e de odor fétido por sangue digerido proveniente do tubo digestivo alto. Indica pelo menos 50-100 mL de sangue perdido.",
       "termos_relacionados": [
@@ -2502,7 +2502,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Sintoma com múltiplas etiologias. Características: localização (quadrantes), carácter (cólica, constante), irradiação, início (súbito/gradual). Abdómen agudo: dor intensa com defesa muscular.",
       "detalhes": "Dor súbita, intensa, 'em facada': suspeitar aneurisma aórtico, dissecção. Dor em FID: apendicite. Dor epigástrica irradiando às costas: pancreatite. Sempre palpar suavemente.",
@@ -2519,7 +2519,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Contracção involuntária da musculatura abdominal à palpação, indicando peritonite ou irritação peritoneal. Voluntária: doente contrai conscientemente. Involuntária (verdadeira): não relaxa mesmo após distracção.",
       "termos_relacionados": [
@@ -2534,7 +2534,7 @@
       "abreviatura": "JVD",
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Ingurgitamento visível das veias jugulares com doente a 45°, indicando aumento da pressão venosa central. Presente em: tamponamento cardíaco, pneumotórax hipertensivo, ICC, TEP maciço.",
       "detalhes": "JVD + hipotensão + sons cardíacos abafados: Tríade de Beck (tamponamento). JVD + hipotensão + MV abolido unilateral: pneumotórax hipertensivo.",
@@ -2551,7 +2551,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Queda da tensão arterial sistólica > 10 mmHg durante a inspiração. Exageração do fenómeno fisiológico normal. Presente em tamponamento cardíaco, asma grave, pneumotórax hipertensivo.",
       "termos_relacionados": [
@@ -2567,7 +2567,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Erecção persistente e involuntária do pénis, não relacionada com estimulação sexual. Em trauma, indica lesão medular (TVM) por perda do controlo autonómico. Sinal importante no trauma vertebral.",
       "termos_relacionados": [
@@ -2582,7 +2582,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Paraplegia: paralisia dos membros inferiores (lesão medular T1 ou abaixo). Tetraplegia: paralisia dos quatro membros (lesão medular cervical). Ambas podem incluir disfunção esfincteriana.",
       "detalhes": "Presença de défice motor ou sensitivo nos membros após trauma: imobilização imediata da coluna. Não testar força se houver risco de agravamento.",
@@ -2599,7 +2599,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Conjunto de três sinais que indicam herniação cerebral iminente por hipertensão intracraniana grave: hipertensão arterial (TAS > 180 mmHg), bradicardia reflexa e alteração do padrão respiratório.",
       "detalhes": "Sinal tardio e gravíssimo. Indica herniação cerebral em curso. Hiperventilação controlada (alvo ETCO2 30-35 mmHg) como medida de ponte — nunca hiperventilar abaixo de ETCO2 30 mmHg. Preparar para transporte imediato.",
@@ -2617,7 +2617,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Período de confusão, sonolência e desorientação após uma convulsão epiléptica, com duração de minutos a horas. Doente gradualmente recupera o estado basal.",
       "detalhes": "Avaliar glicemia (hipoglicemia pode causar convulsão E estado pós-ictal semelhante a AVC). Não confundir sonolência pós-ictal com rebaixamento do nível de consciência por AVC.",
@@ -2635,7 +2635,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Fraqueza ou paralisia focal transitória de um membro após convulsão focal, com duração de minutos a horas. Pode mimetizar AVC. Resolve espontaneamente.",
       "detalhes": "Contexto de convulsão prévia + défice motor transitório = suspeitar Paralisia de Todd antes de AVC. História de epilepsia é chave.",
@@ -2652,7 +2652,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Hemorragia nasal. Anterior (plexo de Kiesselbach): mais frequente, geralmente benigna. Posterior: mais grave, difícil de controlar, risco de aspiração. Associada a HTA, trauma, coagulopatia.",
       "detalhes": "Posição sentada ligeiramente inclinada para a frente. Compressão da asa nasal 10-15 min. Não inclinar cabeça para trás (risco de aspiração).",
@@ -2669,7 +2669,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Hemorragia pelo canal auricular. Após trauma craniano pode indicar fractura da base do crânio. Líquido claro pelo ouvido (orroreia de LCR) é sinal específico de fractura da base.",
       "detalhes": "Não tamponar o ouvido em suspeita de fractura da base. Não inserir objectos. Cobrir com compressas estéreis.",
@@ -2686,7 +2686,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Ruídos respiratórios produzidos pelo movimento de secreções nas vias aéreas superiores em doente inconsciente ou com reflexo de tosse ausente. Sinal de via aérea em risco de obstrução.",
       "detalhes": "Aspiração das secreções. Considerar posição lateral de segurança ou via aérea avançada. Distinguir de roncos (vias aéreas inferiores).",
@@ -2703,7 +2703,7 @@
       "abreviatura": null,
       "categoria": "Sintomatologia",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Aumento do volume abdominal por acumulação de gás, líquido (ascite, hemoperitoneu) ou conteúdo intestinal. Após trauma abdominal fechado, pode indicar hemorragia interna.",
       "detalhes": "Distensão abdominal após trauma: considerar lesão de órgão sólido (fígado, baço). Associar a taquicardia e hipotensão = choque hemorrágico interno.",
@@ -2720,7 +2720,7 @@
       "abreviatura": "INEM",
       "categoria": "Protocolos INEM",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Organismo público português responsável pela coordenação do Sistema Integrado de Emergência Médica (SIEM). Gere o CODU, os meios de emergência pré-hospitalar e a formação dos técnicos.",
       "detalhes": "Linha de emergência: 112. CODU coordena todos os meios: SBV, SIV, VMER, HEM.",
@@ -2738,7 +2738,7 @@
       "abreviatura": "SIEM",
       "categoria": "Protocolos INEM",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Sistema que articula todos os intervenientes na emergência médica em Portugal: CODU, meios de socorro, hospitais e serviços de saúde. Activado pelo 112.",
       "termos_relacionados": [
@@ -2753,7 +2753,7 @@
       "abreviatura": "Amb SBV",
       "categoria": "Protocolos INEM",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Meio de emergência tripulado por no mínimo dois TAS. Em muitas ambulâncias INEM a equipa inclui TAE. Capacidade: SBV, DAE, oxigenoterapia, imobilização e transporte.",
       "termos_relacionados": [
@@ -2770,7 +2770,7 @@
       "abreviatura": "SIV",
       "categoria": "Protocolos INEM",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Meio de emergência tripulado por enfermeiro INEM e TAE. Capacidade intermédia entre SBV e VMER: monitorização avançada, acesso EV/IO, fármacos protocolados (PAA), VNI/CPAP e IOT pelo enfermeiro.",
       "detalhes": "O enfermeiro SIV actua sob Protocolos de Actuação Autónoma (PAA) aprovados pelo INEM. O TAE apoia, monitoriza, prepara fármacos e executa intervenções da sua competência. Complementa ou substitui a VMER em situações de menor complexidade.",
@@ -2788,7 +2788,7 @@
       "abreviatura": "VMER",
       "categoria": "Protocolos INEM",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Meio de emergência com médico e enfermeiro INEM. Máxima diferenciação pré-hospitalar: SAV completo, fármacos avançados, procedimentos invasivos. Não transporta — trabalha com ambulância.",
       "termos_relacionados": [
@@ -2805,7 +2805,7 @@
       "abreviatura": "HEM",
       "categoria": "Protocolos INEM",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Meio aéreo do INEM tripulado por médico e enfermeiro. Indicado para: zonas de difícil acesso, transporte urgente inter-hospitalar, trauma grave, IMV. Raio de acção ~60 km.",
       "detalhes": "Activação pelo CODU. Zona de aterragem mínima: 30×30 m plana e degajada. Sinalizar com braços em Y (terra segura).",
@@ -2822,7 +2822,7 @@
       "abreviatura": "UMIPE",
       "categoria": "Protocolos INEM",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Meio do INEM com psicólogos de emergência para apoio psicológico imediato a vítimas, familiares e profissionais em situações de crise (IMV, morte súbita, catástrofe).",
       "termos_relacionados": [
@@ -2838,7 +2838,7 @@
       "abreviatura": "VV AVC",
       "categoria": "Protocolos INEM",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Protocolo de activação prioritária para doentes com suspeita de AVC. Objectivo: reduzir o tempo entre início dos sintomas e tratamento (trombólise/trombectomia). Meta: porta-agulha < 60 min.",
       "detalhes": "Critérios de activação pré-hospitalar: FAST positivo + sintomas < 4,5h + sem critérios de exclusão. Pré-aviso ao hospital receptor obrigatório. Registar hora do último estado normal.",
@@ -2856,7 +2856,7 @@
       "abreviatura": "VV Coronária",
       "categoria": "Protocolos INEM",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Protocolo de activação prioritária para STEMI. Objectivo: reduzir o tempo de isquemia total. Meta: primeiro contacto médico-balão < 90 min (primária) ou < 30 min (farmacoinvasiva).",
       "detalhes": "Critérios: ECG com supradesnivelamento ST ≥ 1 mm em ≥ 2 derivações contíguas ou BRE novo. ECG 12D deve ser realizado em < 10 min do contacto. Pré-aviso ao laboratório de hemodinâmica.",
@@ -2874,7 +2874,7 @@
       "abreviatura": "VV Sépsis",
       "categoria": "Protocolos INEM",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Protocolo de identificação e activação precoce de sépsis. Critérios pré-hospitalares: suspeita de infecção + ≥ 2 critérios SIRS ou qSOFA ≥ 2. Objectivo: bundle de sépsis < 1h.",
       "detalhes": "Bundle pré-hospitalar TAE: O2, acesso EV, colheita de hemoculturas (se possível), fluidos 500 ml SF, pré-aviso.",
@@ -2892,7 +2892,7 @@
       "abreviatura": "VV Trauma",
       "categoria": "Protocolos INEM",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Protocolo de activação do centro de trauma para vítimas com trauma grave. Critérios: mecanismo de alta energia, sinais vitais alterados ou lesões anatómicas graves.",
       "detalhes": "Critérios de activação: GCS ≤ 13, TAS < 90 mmHg, FR < 10 ou > 29, amputação proximal, fractura de 2 ossos longos, TCE grave, queimadura > 15% SCQ.",
@@ -2910,7 +2910,7 @@
       "abreviatura": null,
       "categoria": "Protocolos INEM",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Algoritmo ERC/INEM para gestão de PCR em adultos. Dois ramos: ritmos chocáveis (FV/TVSP) — desfibrilhação + RCP + adrenalina + amiodarona; ritmos não chocáveis (Assistolia/AESP) — RCP + adrenalina + pesquisa 4H/4T.",
       "detalhes": "Ciclos de 2 min de RCP. Adrenalina 1 mg EV/IO: ritmo chocável → após 3º choque, depois cada 3-5 min; ritmo não chocável → logo que possível, depois cada 3-5 min. Amiodarona: 300 mg após 3º choque; 150 mg após 5º choque (se FV/TVSP persistente). Lidocaína 100 mg: alternativa se amiodarona indisponível.",
@@ -2931,7 +2931,7 @@
       "abreviatura": null,
       "categoria": "Protocolos INEM",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Situações em que o INEM não inicia manobras de reanimação: sinais inequívocos de morte (rigidez cadavérica, lividez, putrefacção, decapitação, hemicorporectomia), ou existência de DAV/DNR válida.",
       "detalhes": "Lesões incompatíveis com a vida: decidir com CODU médico. DAV: verificar autenticidade do documento. Comunicar sempre a decisão ao CODU.",
@@ -2950,7 +2950,7 @@
       "abreviatura": null,
       "categoria": "Protocolos INEM",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Condições para ponderar suspensão de manobras de reanimação após RCP prolongada: causa irreversível identificada, ausência de ROSC após 30 min de SAV adequado, ETCO2 persistentemente < 10 mmHg após 20 min.",
       "detalhes": "Decisão sempre partilhada com médico do CODU ou VMER. Excepções: hipotermia, intoxicação, afogamento em água fria, jovens.",
@@ -2969,7 +2969,7 @@
       "abreviatura": "DAV",
       "categoria": "Protocolos INEM",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Documento legal em que o cidadão expressa previamente a sua vontade sobre cuidados de saúde, incluindo recusa de manobras de reanimação. Registadas no RENTEV.",
       "detalhes": "O técnico deve verificar a existência de DAV antes de iniciar RCP se houver informação da família. Contactar CODU para validação. Documento em papel ou pulseira de identificação.",
@@ -2987,7 +2987,7 @@
       "abreviatura": "DNR",
       "categoria": "Protocolos INEM",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Ordem médica que indica que não devem ser iniciadas manobras de reanimação cardiopulmonar em caso de PCR. Pode fazer parte das DAV ou ser emitida por médico assistente.",
       "termos_relacionados": [
@@ -3004,7 +3004,7 @@
       "abreviatura": null,
       "categoria": "Protocolos INEM",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Protocolo INEM para abordagem de suspeita de AVC: 1) Aplicar FAST; 2) Registar hora do último estado normal; 3) Glicemia capilar; 4) Monitorização; 5) O2 se SpO2 < 94%; 6) Acesso EV; 7) Activar Via Verde AVC; 8) Pré-aviso hospitalar.",
       "detalhes": "Não administrar glicose sem confirmar hipoglicemia. Não administrar AAS (pode ser hemorrágico). Posição: cabeceira 30° se SpO2 normal. Transporte urgente sem demora.",
@@ -3023,7 +3023,7 @@
       "abreviatura": null,
       "categoria": "Protocolos INEM",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Protocolo INEM para SCA: 1) O2 se SpO2 < 94%; 2) ECG 12D < 10 min; 3) AAS 300 mg VO; 4) Acesso EV; 5) Monitorização contínua; 6) Analgesia (morfina/fentanil); 7) Activar Via Verde Coronária se STEMI; 8) Pré-aviso hospitalar.",
       "detalhes": "Posição: semi-sentado se sem choque. Não atrasar transporte para repetir ECG. Nitrato sublingual contraindicado se TAS < 90 mmHg, uso de inibidores PDE5 ou EAM inferior (suspeitar envolvimento VD).",
@@ -3042,7 +3042,7 @@
       "abreviatura": "C-ABCDE",
       "categoria": "Protocolos INEM",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Algoritmo de trauma com controlo de hemorragia exsanguinante ANTES da via aérea: C (Catastrophic haemorrhage) — controlo de hemorragia maciça externa; depois ABCDE standard.",
       "detalhes": "O C foi adicionado após experiência militar: hemorragia exsanguinante mata antes da obstrução da via aérea. Tourniquet, penso hemostático e pressão directa são as primeiras intervenções.",
@@ -3060,7 +3060,7 @@
       "abreviatura": null,
       "categoria": "Protocolos INEM",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Estratégia de ressuscitação em trauma hemorrágico que aceita TAS 80-90 mmHg (ou PAM 50-65 mmHg) para evitar hemodiluição e desalojamento de coágulos antes do controlo cirúrgico definitivo.",
       "detalhes": "Excepção: TCE grave — manter TAS > 90 mmHg para perfusão cerebral. Não aplicar em trauma penetrante torácico com tamponamento cardíaco.",
@@ -3078,7 +3078,7 @@
       "abreviatura": "DCR",
       "categoria": "Protocolos INEM",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Abordagem de ressuscitação em trauma grave com hemorragia maciça: controlo precoce de hemorragia, hipotensão permissiva, uso preferencial de hemoderivados (1:1:1 eritrócitos/plasma/plaquetas) em detrimento de cristalóides.",
       "termos_relacionados": [
@@ -3094,7 +3094,7 @@
       "abreviatura": "TXA",
       "categoria": "Protocolos INEM",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Antifibrinolítico que inibe a degradação do coágulo. Indicado em trauma hemorrágico grave nas primeiras 3 horas (idealmente < 1 hora). Dose: 1ª dose — 1 g IV em 10 min; 2ª dose — 1 g IV em perfusão ao longo de 8 horas (iniciar logo após 1ª dose).",
       "detalhes": "Estudo CRASH-2: reduz mortalidade por hemorragia se administrado nas primeiras 3h. Após 3h: sem benefício e potencialmente prejudicial (pró-trombótico). Não usar em hemorragia não traumática (excepção: obstétrica — ver WOMAN trial).",
@@ -3111,7 +3111,7 @@
       "abreviatura": null,
       "categoria": "Protocolos INEM",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Conceito que estabelece que o tratamento definitivo de trauma grave nas primeiras 60 minutos após lesão reduz significativamente a mortalidade. Orienta a urgência do transporte e intervenções pré-hospitalares.",
       "detalhes": "Na prática actual: 'platinum 10 minutes' — máximo 10 min na cena em trauma instável antes de iniciar transporte ('load and go'). Intervenções que não podem ser feitas em movimento fazem-se no local.",
@@ -3128,7 +3128,7 @@
       "abreviatura": null,
       "categoria": "Protocolos INEM",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Scoop and Run: transporte rápido com intervenções mínimas no local (preferível em trauma instável, hemorragia interna, TCE grave). Stay and Play: estabilização no local antes do transporte (preferível em PCR, EAP, anafilaxia).",
       "detalhes": "Regra: se o tratamento definitivo é cirúrgico → Scoop and Run. Se o tratamento é médico e pode ser feito pré-hospitalarmente → Stay and Play. Trauma instável = sempre Scoop and Run.",
@@ -3145,7 +3145,7 @@
       "abreviatura": "ISR",
       "categoria": "Protocolos INEM",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Técnica de IOT que combina sedação e bloqueio neuromuscular simultâneos para minimizar o risco de aspiração e facilitar a laringoscopia. Em INEM, ISR é realizada pelo enfermeiro SIV (sob Protocolo de Actuação Autónoma) ou pelo médico VMER. O TAE conhece o procedimento para apoiar activamente: preparar fármacos, pré-oxigenar, aplicar pressão cricoide e confirmar posição.",
       "detalhes": "Fármacos INEM: Cetamina 1-2 mg/kg IV (sedação) + Succinilcolina 1,5 mg/kg IV ou Rocurónio 1,2 mg/kg IV (BNM). Passos: Pré-oxigenação 3 min → Sedação → BNM → Pressão cricoide (Sellick) → Laringoscopia → Confirmar com ETCO2.",
@@ -3163,7 +3163,7 @@
       "abreviatura": null,
       "categoria": "Protocolos INEM",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Protocolo para gestão da via aérea quando a IOT falha ou é previsivelmente difícil. Progressão: optimização da posição → supraglótico (I-gel/LMA) → cricotirotomia de emergência.",
       "detalhes": "Progressão por níveis de competência INEM: TAE → optimização de posição e supraglótico (I-gel/LMA). Enfermeiro SIV → IOT (até 3 tentativas). Médico VMER → cricotirotomia de emergência ('can't intubate, can't oxygenate'). Regra das 3 tentativas de IOT antes de escalar.",
@@ -3182,7 +3182,7 @@
       "abreviatura": null,
       "categoria": "Protocolos INEM",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Procedimento de via aérea cirúrgica de emergência em situação 'can't intubate, can't oxygenate', após falha de IOT e supraglótico. Em INEM, realizado pelo médico VMER. O TAE deve conhecer o procedimento para preparar material e assistir.",
       "detalhes": "Técnica cirúrgica: incisão vertical pele + horizontal membrana cricotiroideia. Inserir tubo 6.0 com balonete. Confirmar com capnografia. Procedimento médico no SIEM.",
@@ -3200,7 +3200,7 @@
       "abreviatura": null,
       "categoria": "Protocolos INEM",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Protocolo INEM para anafilaxia: 1) Remover alérgeno; 2) Adrenalina 0,5 mg IM (coxa anterolateral); 3) Posição supina + elevação MI (choque) ou sentado (dispneia); 4) O2 alto débito; 5) Acesso EV + SF 500-1000 ml.",
       "detalhes": "TAE: repetir adrenalina IM a cada 5 min se necessário. Anti-histamínico e corticóide são adjuvantes, nunca substituem adrenalina. Risco de recorrência bifásica nas 6-12h — transporte obrigatório.",
@@ -3218,7 +3218,7 @@
       "abreviatura": null,
       "categoria": "Protocolos INEM",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Protocolo INEM: 1) Proteger de lesões; 2) Posição lateral; 3) O2; 4) Glicemia capilar; 5) TAS: se < 5 min → vigiar; se > 5 min → TAE: midazolam 0,1-0,2 mg/kg IM/IV ou diazepam 10 mg rectal.",
       "detalhes": "Nunca introduzir nada na boca. Não imobilizar os membros. Registar duração e características da crise. Estado epiléptico: convulsão > 5 min ou crises repetidas sem recuperação.",
@@ -3236,7 +3236,7 @@
       "abreviatura": null,
       "categoria": "Protocolos INEM",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Protocolo INEM: Glicemia < 70 mg/dL. Consciente e com capacidade de deglutição: glicose oral (sumo, gel). Inconsciente ou sem via oral: TAS → posição lateral + transporte; TAE → Glucose 30% 50-100 ml IV ou glucagom 1 mg IM.",
       "detalhes": "Repetir glicemia 15 min após tratamento. Se não houver recuperação após glucose IV → TAE: considerar causa alternativa (AVC, TCE). Sempre transportar.",
@@ -3254,7 +3254,7 @@
       "abreviatura": null,
       "categoria": "Protocolos INEM",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Abordagem de intoxicação pré-hospitalar: 1) Garantir segurança (CBRN); 2) Suporte básico ABCDE; 3) Identificar agente (embalagem, testemunhas, CIAV); 4) Antídoto específico se disponível; 5) Descontaminação se necessário.",
       "detalhes": "CIAV — Centro de Informação Antivenenos: 808 250 143. Não induzir vómito. Carvão activado: apenas em < 1h, doente consciente, agente não corrosivo. Contaminação química: descontaminação antes de transportar.",
@@ -3272,7 +3272,7 @@
       "abreviatura": "CIAV",
       "categoria": "Protocolos INEM",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Serviço de informação toxicológica do INEM disponível 24h/dia. Fornece orientação sobre intoxicações, antídotos e conduta. Contacto: 808 250 143.",
       "termos_relacionados": [
@@ -3287,7 +3287,7 @@
       "abreviatura": null,
       "categoria": "Protocolos INEM",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Protocolo INEM para parto iminente: 1) Preparar ambiente e kit de parto; 2) Posição dorsal ou semi-lateral; 3) Suportar cabeça suavemente; 4) Verificar circular do cordão; 5) Não tracionar; 6) Clampar cordão em 2 locais; 7) APGAR 1º e 5º min; 8) Manter aquecido.",
       "detalhes": "Apresentação pélvica: não tracionar. Distocia de ombros: manobra de McRoberts (hiperflexão das ancas). Hemorragia pós-parto: massagem uterina + ocitocina (TAE). Contactar CODU.",
@@ -3305,7 +3305,7 @@
       "abreviatura": null,
       "categoria": "Protocolos INEM",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Protocolo de gestão de Incidente de Múltiplas Vítimas: 1) Comunicar METHANE ao CODU; 2) Estabelecer Posto de Comando; 3) Triagem START; 4) Áreas de tratamento por prioridade; 5) Evacuação por prioridade; 6) Registo das vítimas.",
       "detalhes": "Prioridades de evacuação: P1 (vermelho) → P2 (amarelo) → P3 (verde). P0 (preto): sem manobras. Ninguém transporta sem autorização do Posto de Comando.",
@@ -3323,7 +3323,7 @@
       "abreviatura": "PC",
       "categoria": "Protocolos INEM",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Local de coordenação operacional num IMV ou catástrofe. Responsável por: gestão de meios, comunicações, decisões de triagem e evacuação. Deve ser estabelecido fora da zona de perigo.",
       "detalhes": "Zonas de IMV: zona quente (perigo, apenas forças especiais), zona morna (triagem/tratamento inicial), zona fria (tratamento definitivo/evacuação).",
@@ -3341,7 +3341,7 @@
       "abreviatura": "BSPH",
       "categoria": "Protocolos INEM",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Documento oficial INEM de registo de ocorrência pré-hospitalar. Inclui: identificação da vítima, hora de activação/chegada/saída, avaliação (sinais vitais, GCS), intervenções realizadas, fármacos e transferência.",
       "detalhes": "Documento legal e clínico. Acompanha sempre o doente ao hospital. Deve ser legível, completo e factual. Erros e omissões têm implicações legais.",
@@ -3358,7 +3358,7 @@
       "abreviatura": null,
       "categoria": "Protocolos INEM",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Comunicação antecipada ao hospital receptor sobre doente em transporte. Permite preparar equipa, bloco ou laboratório de hemodinâmica. Obrigatório em: STEMI, AVC, trauma grave, PCR com ROSC.",
       "detalhes": "Usar estrutura SBAR. Incluir: motivo, sinais vitais, intervenções realizadas, tempo estimado de chegada. Confirmar hospital receptor com CODU.",
@@ -3376,7 +3376,7 @@
       "abreviatura": null,
       "categoria": "Protocolos INEM",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Protocolo INEM para PCR pediátrica: 5 ventilações iniciais (causa hipóxica mais frequente em pediatria). 2 reanimadores: 15 compressões : 2 ventilações. 1 reanimador: 30 compressões : 2 ventilações (igual ao adulto). Lactente: 2 dedos, profundidade 4 cm. Criança: 1 mão, profundidade 5 cm.",
       "detalhes": "Diferença chave do adulto: 5 ventilações iniciais antes de iniciar ciclos. Desfibrilhação pediátrica: 4 J/kg (bifásico), escalando para 4-8 J/kg. Adrenalina: 0,01 mg/kg IV/IO. Amiodarona: 5 mg/kg.",
@@ -3394,7 +3394,7 @@
       "abreviatura": null,
       "categoria": "Protocolos INEM",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Fita de medição pediátrica que estima o peso da criança pelo comprimento e fornece doses de fármacos, tamanhos de equipamentos e parâmetros vitais por cor/peso. Reduz erros de medicação em emergência pediátrica.",
       "detalhes": "Colocar a fita da cabeça aos pés da criança. Ler a cor correspondente ao nível dos pés. Usar a cor para seleccionar doses e equipamentos.",
@@ -3410,7 +3410,7 @@
       "abreviatura": "CBRN",
       "categoria": "Protocolos INEM",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Incidente envolvendo agentes Químicos, Biológicos, Radiológicos ou Nucleares. Requer equipamento de protecção individual (EPI) adequado e procedimentos especiais de descontaminação.",
       "detalhes": "Regra de ouro: NÃO entrar na zona quente sem EPI adequado. Descontaminação antes de tratamento. Isolar e identificar. Activar CODU e autoridades competentes (Protecção Civil, SEPNA, Bombeiros CBRN).",
@@ -3428,7 +3428,7 @@
       "abreviatura": null,
       "categoria": "Protocolos INEM",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Conjunto de sinais e sintomas característicos de uma classe de tóxicos. Permite identificar o agente e orientar o antídoto mesmo sem confirmação laboratorial.",
       "detalhes": "Colinérgico (SLUDGE): Salivação, Lacrimejo, Urinação, Defecação, GI, Emese + bradicardia, broncoespasmo (organofosforados) → Atropina. Opioide: miose + depressão respiratória + coma → Naloxona. Simpaticomimético: midríase + taquicardia + HTA + agitação (cocaína, anfetaminas) → benzodiazepínico.",
@@ -3446,7 +3446,7 @@
       "abreviatura": "SLUDGE",
       "categoria": "Protocolos INEM",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Mnemónica do síndrome colinérgico por organofosforados/inibidores da colinesterase: Salivação excessiva, Lacrimejo, Urinação involuntária, Defecação, espasmos GI, Emese (vómito) + bradicardia + broncoespasmo + miose.",
       "detalhes": "Antídoto: Atropina IV em doses progressivas até secura das secreções brônquicas (não pela FC). Pralidoxima se disponível. EPI obrigatório.",
@@ -3464,7 +3464,7 @@
       "abreviatura": null,
       "categoria": "Protocolos INEM",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Avaliação sistemática dos perigos na cena de emergência antes de aproximação. Prioridade absoluta: segurança da equipa. Avaliar: tráfego, estruturas instáveis, incêndio, electricidade, violência, CBRN.",
       "detalhes": "Mnemónica de chegada à cena: FCEM — Forças (de segurança necessárias?), Cinemática (mecanismo de lesão), Electricidade/Gás, Multivítimas (quantas?).",
@@ -3481,7 +3481,7 @@
       "abreviatura": null,
       "categoria": "Protocolos INEM",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Estudo das forças envolvidas num trauma para prever padrões de lesão antes da avaliação clínica. Baseia-se nas leis da física: energia cinética, desaceleração, compressão.",
       "detalhes": "Alta energia: queda > 6m, colisão > 60 km/h, atropelamento, ejecção de veículo, capotamento. Baixa energia: queda da própria altura. Alta energia → procurar lesões ocultas mesmo sem sinais óbvios.",
@@ -3499,7 +3499,7 @@
       "abreviatura": null,
       "categoria": "Protocolos INEM",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Tempo total passado no local da ocorrência. Em trauma instável: objectivo < 10 min (platinum 10 minutes). Intervenções que prolonguem o tempo de cena só se justificam se não puderem ser feitas durante transporte.",
       "detalhes": "Regra: acesso vascular, IOT e controlo de hemorragia externas no local se rápidos; o resto em movimento. Documentar: hora de chegada, hora de saída.",
@@ -3516,7 +3516,7 @@
       "abreviatura": "TEPH",
       "categoria": "Protocolos INEM",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Designação genérica dos profissionais de emergência pré-hospitalar em Portugal. Inclui TAS (Técnico de Ambulância de Socorro) e TAE (Técnico de Ambulância de Emergência). Actividade regulada pelo DL 34/2012 e formação certificada pelo INEM.",
       "termos_relacionados": [
@@ -3533,7 +3533,7 @@
       "abreviatura": "PAA",
       "categoria": "Protocolos INEM",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Protocolos clínicos aprovados pelo INEM que permitem ao enfermeiro SIV iniciar intervenções avançadas sem contacto prévio com médico regulador, em situações específicas e bem definidas. O TAE executa as intervenções da sua competência no âmbito do mesmo protocolo.",
       "detalhes": "Exemplos de PAA: protocolo de SCA, AVC, anafilaxia, convulsão, hipoglicemia. O TAE não tem PAA próprios — actua sob orientação do CODU, do enfermeiro SIV ou do médico VMER.",
@@ -3551,7 +3551,7 @@
       "abreviatura": "NOC",
       "categoria": "Protocolos INEM",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Documentos clínicos oficiais do INEM que estabelecem orientações baseadas em evidência para a abordagem de situações específicas em contexto pré-hospitalar. Incluem critérios de activação, algoritmos de tratamento e indicações de transporte.",
       "termos_relacionados": [
@@ -3567,7 +3567,7 @@
       "abreviatura": "O2",
       "categoria": "SBV",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Administração suplementar de oxigénio para corrigir ou prevenir hipoxemia. Dispositivos: óculos nasais (1-4 L/min, SpO2 94-96%), máscara simples (5-10 L/min), máscara com reservatório — não reinalação (10-15 L/min, FiO2 ~85%), VNI/IOT.",
       "detalhes": "Alvos INEM (ERC 2021): adulto geral SpO2 94-98%; DPOC/retenção CO2 88-92%; PCR 100% O2; SCA sem hipoxemia 94-98% (não hiperoxygenar). O2 a 100% por MRNR obrigatório em: intoxicação CO, PCR, trauma grave.",
@@ -3586,7 +3586,7 @@
       "abreviatura": null,
       "categoria": "SBV",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Compressões abdominais subdiafragmáticas aplicadas em vítima consciente com OVACE grave. Objectivo: aumentar pressão intratorácica para expulsar corpo estranho.",
       "detalhes": "Técnica: posicionar-se atrás da vítima, mãos em gancho no epigastro, comprimir para dentro e para cima. Alternada com 5 pancadas interescapulares. Contraindicada em: grávidas (usar compressões torácicas), obesos severos (usar compressões torácicas), lactentes (usar compressões torácicas e dorsais).",
@@ -3604,7 +3604,7 @@
       "abreviatura": "NEWS2",
       "categoria": "Avaliação",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Sistema de pontuação de deterioração clínica baseado em 7 parâmetros: FR, SpO2, necessidade de O2 suplementar, TA sistólica, FC, nível de consciência (AVDS) e temperatura. Pontuação total orienta urgência de resposta. Adoptado pelo INEM para rastreio de sépsis e deterioração.",
       "detalhes": "Pontuação ≥ 5 (ou ≥ 3 num único parâmetro): deterioração clínica — activar CODU/SIV/VMER. Pontuação ≥ 7: deterioração grave — via verde sépsis ou activação de VMER.",
@@ -3622,7 +3622,7 @@
       "abreviatura": null,
       "categoria": "Trauma",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Segmento torácico instável resultante de fractura de 3 ou mais costelas consecutivas em dois locais, criando um segmento 'flutuante'. Causa respiração paradoxal e dor intensa. Risco de contusão pulmonar subjacente e insuficiência respiratória.",
       "detalhes": "Tratamento pré-hospitalar: analgesia, O2, posição semi-sentada, estabilização do segmento (compressão manual suave ou penso volumoso). Vigilância de insuficiência respiratória progressiva. TAE: VNI/CPAP se disponível e SpO2 < 94%.",
@@ -3639,7 +3639,7 @@
       "abreviatura": null,
       "categoria": "Trauma",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Acumulação de sangue na cavidade pleural por lesão de vasos intercostais, pulmão ou grandes vasos. Causa: hipofonese/ausência de MV na base + embotamento à percussão + choque hemorrágico.",
       "detalhes": "Distinguir de pneumotórax (hipersonoridade). Hemotórax maciço: > 1500 mL — choque rapidamente progressivo. Pré-hospitalar: O2, acesso EV, fluidos (hipotensão permissiva), transporte urgente para cirurgia torácica.",
@@ -3656,7 +3656,7 @@
       "abreviatura": null,
       "categoria": "Obstétrico",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Emergência obstétrica em que o ombro anterior fetal impacta na sínfise púbica após saída da cabeça, impedindo o parto. Risco de asfixia fetal por compressão do cordão.",
       "detalhes": "Manobra de McRoberts: hiperflexão máxima das coxas da parturiente sobre o abdómen (aumenta o diâmetro pélvico). Pressão suprapúbica (Rubin): empurrar ombro anterior para baixo e lateralmente. NÃO tracionar a cabeça. Chamar CODU. Transporte imediato se manobras falharem.",
@@ -3673,7 +3673,7 @@
       "abreviatura": "EVN",
       "categoria": "Avaliação",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Instrumento de avaliação subjectiva da dor em que o doente atribui um valor de 0 (sem dor) a 10 (pior dor imaginável). Obrigatório registar no BSPH antes e após analgesia.",
       "detalhes": "EVN 1-3: ligeira; 4-6: moderada; 7-10: severa. Em doente com alteração cognitiva usar escala comportamental (ex: FLACC). Em pediátrico < 3 anos: escala FLACC ou observação comportamental.",
@@ -3691,7 +3691,7 @@
       "abreviatura": "SIEVE",
       "categoria": "Triagem",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Método britânico de triagem primária em IMV, funcionalmente equivalente ao START. Avalia sequencialmente: Andar → Respiração → FR → TRC → Consciência. Classifica em: Imediato (vermelho), Urgente (amarelo), Minor (verde), Expectante (preto).",
       "detalhes": "Parâmetros de corte: FR < 10 ou > 29 → Imediato; TRC > 2s → Imediato; sem respiração após desobstrução → Expectante. Usado em conjunto com SORT (triagem secundária). Adoptado em alguns protocolos INEM para IMV.",
@@ -3709,7 +3709,7 @@
       "abreviatura": null,
       "categoria": "Comunicações",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Transmissão do ECG de 12 derivações registado pré-hospitalarmente para o hospital receptor via rede de dados (Bluetooth/4G) ou fax, permitindo diagnóstico remoto e activação precoce da Via Verde Coronária antes da chegada do doente.",
       "detalhes": "Reduz tempo porta-balão ao permitir activação do laboratório de hemodinâmica antes da chegada. Disponível nos monitores desfibrilhadores de algumas SIV e VMER INEM. Confirmar número de fax/sistema do hospital receptor com CODU.",
@@ -3727,7 +3727,7 @@
       "abreviatura": "PET",
       "categoria": "SAV",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Estimulação cardíaca eléctrica externa através de eléctrodos adesivos colocados no tórax. Indicado em bradicardia sintomática refractária à atropina. Em INEM, iniciado pelo enfermeiro SIV ou médico VMER; o TAE aplica os eléctrodos e monitoriza.",
       "detalhes": "Frequência inicial: 70-80 ppm. Energia: iniciar a 60-70 mA e aumentar até captura (spike com QRS largo seguido). Verificar captura mecânica (pulso). Analgesia/sedação para conforto (doloroso). Considerar TV induzida por PET — vigiar monitor.",
@@ -3745,7 +3745,7 @@
       "abreviatura": null,
       "categoria": "SBV",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Modelo conceptual ERC/INEM que representa os elos sequenciais que maximizam a sobrevivência à PCR: 1) Reconhecimento precoce e pedido de ajuda (112); 2) RCP imediata por leigo; 3) Desfibrilhação precoce (DAE); 4) SAV por profissionais; 5) Cuidados pós-reanimação.",
       "detalhes": "Cada elo em falta reduz significativamente a sobrevivência. A desfibrilhação nos primeiros 3-5 min pode atingir sobrevivência de 50-70%. A RCP por leigo duplica ou triplica a probabilidade de sobrevivência.",
@@ -3763,7 +3763,7 @@
       "abreviatura": "MRNR",
       "categoria": "Equipamentos",
       "nivel": [
-        "TEPH"
+        "Bombeiro"
       ],
       "definicao": "Máscara facial com reservatório de O2 e válvulas unidireccionais que impedem a reinalação de ar expirado. Permite FiO2 de 85-90% com débito de 10-15 L/min. Dispositivo de oxigenoterapia de alto débito.",
       "detalhes": "Débito mínimo: 10 L/min (para manter o reservatório insuflado). Indicações: intoxicação por CO (100% O2), trauma grave, hipoxemia grave, PCR pré-IOT. Não usar em DPOC com hipercapnia crónica sem monitorização — risco de supressão do drive hipóxico.",

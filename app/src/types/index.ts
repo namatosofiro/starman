@@ -3,7 +3,7 @@ export interface Termo {
   termo: string
   abreviatura: string | null
   categoria: string
-  nivel: 'TEPH'[]
+  nivel: 'Bombeiro'[]
   definicao: string
   detalhes?: string
   termos_relacionados: string[]

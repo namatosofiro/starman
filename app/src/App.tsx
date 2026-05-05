@@ -45,7 +45,7 @@ export default function App() {
           <StarOfLife size={30} />
           <div>
             <h1 className="text-white font-semibold text-sm leading-none">Starman</h1>
-            <p className="text-slate-500 text-xs">{total} termos · TEPH</p>
+            <p className="text-slate-500 text-xs">{total} termos · Bombeiros</p>
           </div>
         </div>
       </header>

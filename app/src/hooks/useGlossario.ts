@@ -10,7 +10,7 @@ export function useGlossario() {
   const fuse: Fuse<Termo> = useMemo(() => buildIndex(data.termos), [])
   const categorias = useMemo(() => getCategorias(data.termos), [])
 
-  const pesquisar = (query: string, nivel?: 'TEPH'): Termo[] => {
+  const pesquisar = (query: string, nivel?: 'Bombeiro'): Termo[] => {
     // pesquisa exacta por abreviatura primeiro
     const upper = query.toUpperCase().trim()
     const exacto = data.termos.filter(

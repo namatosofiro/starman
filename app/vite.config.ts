@@ -12,7 +12,7 @@ export default defineConfig({
       manifest: {
         name: 'Starman',
         short_name: 'Starman',
-        description: 'Starman — Glossário de Emergência Pré-Hospitalar para TEPH',
+        description: 'Starman — Glossário de Emergência Pré-Hospitalar para Bombeiros',
         theme_color: '#1a56a0',
         background_color: '#0f172a',
         display: 'standalone',

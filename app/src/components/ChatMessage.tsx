@@ -27,7 +27,7 @@ export default function ChatMessage({ message, onRelacionado }: Props) {
             <span className="text-white font-semibold text-lg">Starman</span>
           </div>
           <p className="text-slate-300 text-sm leading-relaxed">
-            Glossário de emergência pré-hospitalar para <strong className="text-white">TEPH</strong>.
+            Glossário de emergência pré-hospitalar para <strong className="text-white">Bombeiros</strong>.
           </p>
           <p className="text-slate-400 text-xs">
             Pesquisa por termo, abreviatura ou categoria. Ex: <span className="text-red-400 font-mono">RCP</span>, <span className="text-red-400 font-mono">PCR</span>, <span className="text-red-400 font-mono">anafilaxia</span>, <span className="text-red-400 font-mono">STEMI</span>
