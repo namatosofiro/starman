@@ -1,0 +1,52 @@
+import type { Protocol } from '../types'
+export const RESPIRATORIO_PROTOCOLS: Protocol[] = [
+  {
+    id: 'dispneia',
+    sectionId: 'respiratorio',
+    title: 'Abordagem à Dispneia',
+    subtitle: 'Diagnóstico diferencial — avaliação rápida',
+    meio: 'TODOS',
+    tags: ['dispneia', 'dificuldade respiratória'],
+    steps: [
+      { step: 1, text: 'Avaliar: FR, SpO₂, auscultação, tiragem, uso músculos acessórios', important: true },
+      { step: 2, text: 'O₂ se SpO₂ < 94% (DPOC: titulada SpO₂ 88–92%)', important: true },
+      { step: 3, text: 'Asma/Broncoespasmo: sibilâncias expiratórias → salbutamol nebulizado', },
+      { step: 4, text: 'EAP: crepitações bilaterais + ortopneia → sentar, CPAP, furosemida', },
+      { step: 5, text: 'Pneumotórax: MV ausente unilateral + timpanismo → descompressão', },
+      { step: 6, text: 'TEP: taquicardia + hipóxia + D-dímero (suspeita clínica)', },
+      { step: 7, text: 'DPOC: exacerbação — broncodilatadores, VNI se indicado', },
+    ],
+  },
+  {
+    id: 'asma',
+    sectionId: 'respiratorio',
+    title: 'Crise Asmática',
+    subtitle: 'Ligeira → Moderada → Grave → Status Asmaticus',
+    meio: 'TODOS',
+    tags: ['asma', 'broncoespasmo', 'sibilâncias'],
+    steps: [
+      { step: 1, text: 'Posição sentada; O₂ para SpO₂ ≥ 94%', },
+      { step: 2, text: 'Salbutamol 2,5–5 mg nebulizado (pode repetir cada 20 min)', important: true },
+      { step: 3, text: 'Ipratrópio 0,5 mg nebulizado (juntar ao salbutamol em crise grave)', },
+      { step: 4, text: 'CRISE GRAVE: silêncio auscultório, SpO₂ < 92%, incapaz de falar = risco vida', important: true, warning: true },
+      { step: 5, text: 'Adrenalina SC/IM 0,3–0,5 mg se sem resposta (VMER)', },
+      { step: 6, text: 'Preparar IOT em deterioração rápida', warning: true },
+    ],
+    alertas: ['Silêncio auscultório = broncoespasmo total → pior sinal possível'],
+  },
+  {
+    id: 'dpoc',
+    sectionId: 'respiratorio',
+    title: 'Exacerbação DPOC',
+    subtitle: 'Risco de insuficiência respiratória hipercápnica',
+    meio: 'TODOS',
+    tags: ['DPOC', 'exacerbação', 'hipercapnia'],
+    steps: [
+      { step: 1, text: 'O₂ TITULADO: alvo SpO₂ 88–92% (risco supressão drive hipóxico)', important: true, warning: true },
+      { step: 2, text: 'Salbutamol + Ipratrópio nebulizados', },
+      { step: 3, text: 'VNI (BIPAP) se pH < 7,35 e PaCO₂ > 45 — reduz IOT (VMER)', },
+      { step: 4, text: 'Monitorizar nível consciência e fadiga muscular', important: true },
+    ],
+    alertas: ['O₂ a alto débito em DPOC pode piorar hipercapnia'],
+  },
+]

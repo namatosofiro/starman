@@ -1,68 +1,99 @@
-import { useState, useRef, useEffect, useCallback } from 'react'
-import type { Message } from './types'
-import { useGlossario } from './hooks/useGlossario'
-import ChatMessage from './components/ChatMessage'
-import SearchBar from './components/SearchBar'
-import QuickActions from './components/QuickActions'
-import StarOfLife from './components/StarOfLife'
+import { useState, useCallback } from 'react'
+import type { ViewScreen, NavScreen } from './types'
 
-function makeId() {
-  return Math.random().toString(36).slice(2)
-}
+import BottomNav from './components/BottomNav'
+import HomeScreen from './components/HomeScreen'
+import ManualScreen from './components/ManualScreen'
+import SearchScreen from './components/SearchScreen'
+import FavoritesScreen from './components/FavoritesScreen'
+import SectionScreen from './components/SectionScreen'
+import ProtocolView from './components/ProtocolView'
+import ScaleCalculator from './components/ScaleCalculator'
+import DrugView from './components/DrugView'
+import ProcedureView from './components/ProcedureView'
+
+const navScreens: NavScreen[] = ['home', 'search', 'manual', 'favorites']
 
 export default function App() {
-  const { pesquisar, total } = useGlossario()
-  const [messages, setMessages] = useState<Message[]>([
-    { id: makeId(), role: 'bot', tipo: 'boas_vindas' },
-  ])
-  const [showActions, setShowActions] = useState(true)
-  const bottomRef = useRef<HTMLDivElement>(null)
+  const [screen, setScreen] = useState<ViewScreen>({ view: 'home' })
+  const [history, setHistory] = useState<ViewScreen[]>([])
 
-  useEffect(() => {
-    bottomRef.current?.scrollIntoView({ behavior: 'smooth' })
-  }, [messages])
+  const navigate = useCallback((next: ViewScreen) => {
+    setHistory((prev) => [...prev, screen])
+    setScreen(next)
+  }, [screen])
 
-  const handleSearch = useCallback(
-    (query: string) => {
-      const userMsg: Message = { id: makeId(), role: 'user', text: query }
-      const resultados = pesquisar(query)
-      const botMsg: Message =
-        resultados.length > 0
-          ? { id: makeId(), role: 'bot', tipo: 'resultados', text: query, resultados }
-          : { id: makeId(), role: 'bot', tipo: 'sem_resultados', text: query }
+  const goBack = useCallback(() => {
+    setHistory((prev) => {
+      if (prev.length === 0) return prev
+      const last = prev[prev.length - 1]
+      setScreen(last)
+      return prev.slice(0, -1)
+    })
+  }, [])
 
-      setMessages((prev) => [...prev, userMsg, botMsg])
-      setShowActions(false)
-    },
-    [pesquisar]
-  )
+  const navigateToNav = useCallback((nav: NavScreen) => {
+    setHistory([])
+    // Map NavScreen to ViewScreen — all NavScreens are valid ViewScreen views
+    const viewMap: Record<NavScreen, ViewScreen> = {
+      home: { view: 'home' },
+      search: { view: 'search' },
+      manual: { view: 'manual' },
+      favorites: { view: 'favorites' },
+    }
+    setScreen(viewMap[nav])
+  }, [])
+
+  const activeNav: NavScreen =
+    navScreens.includes(screen.view as NavScreen)
+      ? (screen.view as NavScreen)
+      : history.length > 0
+      ? (history[0].view as NavScreen) ?? 'home'
+      : 'home'
+
+  const renderScreen = () => {
+    switch (screen.view) {
+      case 'home':
+        return <HomeScreen onNavigate={navigate} />
+      case 'search':
+        return <SearchScreen onNavigate={navigate} />
+      case 'manual':
+        return <ManualScreen onNavigate={navigate} />
+      case 'favorites':
+        return <FavoritesScreen onNavigate={navigate} />
+      case 'section':
+        return (
+          <SectionScreen
+            sectionId={screen.sectionId}
+            onNavigate={navigate}
+            onBack={goBack}
+          />
+        )
+      case 'protocol':
+        return (
+          <ProtocolView
+            protocolId={screen.protocolId}
+            onBack={goBack}
+            onNavigate={navigate}
+          />
+        )
+      case 'scale':
+        return <ScaleCalculator scaleId={screen.scaleId} onBack={goBack} />
+      case 'drug':
+        return <DrugView drugId={screen.drugId} onBack={goBack} />
+      case 'procedure':
+        return <ProcedureView procedureId={screen.procedureId} onBack={goBack} />
+      default:
+        return <HomeScreen onNavigate={navigate} />
+    }
+  }
 
   return (
-    <div className="flex flex-col h-full bg-slate-950 max-w-2xl mx-auto w-full">
-      {/* Header */}
-      <header className="flex items-center justify-between px-4 py-3 bg-slate-900 border-b border-slate-800 shrink-0">
-        <div className="flex items-center gap-2.5">
-          <StarOfLife size={30} />
-          <div>
-            <h1 className="text-white font-semibold text-sm leading-none">Starman</h1>
-            <p className="text-slate-500 text-xs">{total} termos · Bombeiros</p>
-          </div>
-        </div>
-      </header>
-
-      {/* Messages */}
-      <div className="flex-1 overflow-y-auto py-3 space-y-1 chat-scroll">
-        {messages.map((m) => (
-          <ChatMessage key={m.id} message={m} onRelacionado={handleSearch} />
-        ))}
-        <div ref={bottomRef} />
+    <div className="h-dvh flex flex-col bg-gray-950 text-white overflow-hidden">
+      <div className="flex-1 flex flex-col overflow-hidden">
+        {renderScreen()}
       </div>
-
-      {/* Quick actions */}
-      {showActions && <QuickActions onAction={handleSearch} />}
-
-      {/* Search bar */}
-      <SearchBar onSearch={handleSearch} />
+      <BottomNav active={activeNav} onNavigate={navigateToNav} />
     </div>
   )
 }

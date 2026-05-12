@@ -10,13 +10,15 @@ export default defineConfig({
     VitePWA({
       registerType: 'autoUpdate',
       manifest: {
-        name: 'Starman',
-        short_name: 'Starman',
-        description: 'Starman — Glossário de Emergência Pré-Hospitalar para Bombeiros',
-        theme_color: '#1a56a0',
-        background_color: '#0f172a',
+        name: 'Manual TEPH',
+        short_name: 'Manual TEPH',
+        description: 'Manual de Bolso — Emergência Pré-Hospitalar INEM/TEPH/Bombeiros',
+        theme_color: '#1e40af',
+        background_color: '#030712',
         display: 'standalone',
+        orientation: 'portrait',
         start_url: '/',
+        categories: ['medical', 'health'],
         icons: [
           { src: '/icon-192.png', sizes: '192x192', type: 'image/png' },
           { src: '/icon-512.png', sizes: '512x512', type: 'image/png' },

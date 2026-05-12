@@ -22,7 +22,7 @@ export function buildIndex(termos: Termo[]) {
 export function search(
   fuse: Fuse<Termo>,
   query: string,
-  filtros?: { categoria?: string; nivel?: 'Bombeiro' }
+  filtros?: { categoria?: string }
 ): Termo[] {
   const q = query.trim()
   if (!q) return []
@@ -31,9 +31,6 @@ export function search(
 
   if (filtros?.categoria) {
     resultados = resultados.filter((t) => t.categoria === filtros.categoria)
-  }
-  if (filtros?.nivel) {
-    resultados = resultados.filter((t) => t.nivel.includes(filtros.nivel!))
   }
 
   return resultados.slice(0, 8)

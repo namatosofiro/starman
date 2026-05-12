@@ -43,7 +43,7 @@ export default function TermCard({ termo, onRelacionado }: Props) {
           <span className={`text-xs px-2 py-0.5 rounded-full border font-medium ${cor}`}>
             {termo.categoria}
           </span>
-          {termo.nivel.map((n) => (
+          {(termo.nivel ?? []).map((n) => (
             <span
               key={n}
               className="text-xs px-2 py-0.5 rounded-full border font-medium bg-red-900/40 text-red-300 border-red-700"
